@@ -11,10 +11,13 @@ Files: `data/sources/overture_places.parquet`, and everything derived from it:
 
 © Overture Maps Foundation, release 2026-11-18.0, https://overturemaps.org
 
-Only the places theme is included. Overture states its licences at
-https://docs.overturemaps.org/attribution/; places are generally stated to be
-under CDLA Permissive 2.0. **This was not re-verified when the repo was
-built. Confirm on that page before publishing the repo with the data in it.**
+Only the places theme is included. Overture's licensing page,
+https://docs.overturemaps.org/attribution/ (checked 2026-12-24), lists the
+places sources as: Meta, Microsoft and other contributors under CDLA
+Permissive 2.0; Foursquare under Apache 2.0 (Copyright 2024 Foursquare Labs,
+Inc., transformed to the Overture schema); AllThePlaces under CC0 1.0. No
+OpenStreetMap (ODbL) data is included: that applies to other Overture themes,
+which this repository does not use.
 
 The vendor files are generated from Overture places with deliberate errors
 added. They are not real vendor data and describe no real vendor.

@@ -1,0 +1,246 @@
+vendor,record_id,name,owner,asset_type,address,postcode,city,country,lat,lon
+vendor_b,B-0001,Exceptioneel,,TRANSPORT,Jan van Galenstraat 64,3115JG,Schiedam,NL,51.904357,4.375963
+vendor_b,B-0002,ALPHA BUNKER-SERVICE,,TRANSPORT,Westhavenkade 87,3133AV,Vlaardingen,NL,51.901996,4.346885
+vendor_b,B-0003,Donna Food,,DISTRIBUTION,Cremerstraat 154,3195VB,Pernis Rotterdam,NL,51.88928,4.385894
+vendor_b,B-0004,JK KEYBOARDS,,IND-SERVICES,Kreekweg 8,,Vlaardingen,NL,51.89933,4.329006
+vendor_b,B-0005,Mgc Specialty Chemicals Netherlands B.v. Rotterdam,,HQ/OFFICE,Theemsweg 5,3197KM,Botlek Rotterdam,NL,51.883884,4.256027
+vendor_b,B-0006,Vondelingenplaat B.V.,,TRANSPORT,Propaanweg 18,3196KH,Vondelingenplaat Rotterdam,NL,51.943269,4.3916
+vendor_b,B-0007,Tank Services Pernis B.v.,,TRANSPORT,Propaanweg 27,3196KH,Vondelingenplaat Rotterdam,NL,51.892079,4.375156
+vendor_b,B-0008,In4u2 B.v.,,MFG,Koddeweg 7,,Hoogvliet Rotterdam,NL,51.867575,4.380177
+vendor_b,B-0009,Serre,,IND-SERVICES,George Stephensonweg 9,3133KJ,Vlaardingen,NL,51.902192,4.31528
+vendor_b,B-0010,One B.v. Pyro,,IND-SERVICES,Merseyweg 10,3197KG,Botlek Rotterdam,NL,51.885365,4.257706
+vendor_b,B-0011,Parabolo,,HQ/OFFICE,Heysekade,3089TE,Rotterdam,NL,51.89241,4.419201
+vendor_b,B-0012,Gle Maritime B.V.,,TRANSPORT,Oppermanstraat 46,3194AC,Hoogvliet Rotterdam,NL,51.869981,4.376496
+vendor_b,B-0013,Fuelsaver4diesel Rotterdam,,MFG,Westfrankelandsedijk 1,3115HG,Schiedam,NL,51.90373,4.397666
+vendor_b,B-0014,B-eled,,DISTRIBUTION,Dwarsweg 27,3181HP,Rozenburg,NL,51.901379,4.23813
+vendor_b,B-0015,Coolers Rotterdam B.v.,,TRANSPORT,Abel Tasmanstraat 1,3165AM,Rotterdam-Albrandswaard,NL,51.868337,4.419996
+vendor_b,B-0016,Tankstorage Beheer Spanje,,STORAGE,Quebecstraat 7,,Botlek Rotterdam,NL,51.886967,4.280611
+vendor_b,B-0017,Waterweg Cold Store 26,,TRANSPORT,Vondelingenweg 550,3196KK,Vondelingenplaat Rotterdam,NL,51.89135,4.324483
+vendor_b,B-0018,Vopak Terminal Vlaardingen B.V.,,STORAGE,Welplaatweg 12,3197KS,Botlek Rotterdam,NL,51.875158,4.27855
+vendor_b,B-0019,POLSKI WARSZTAT VLAARDINGEN MSV  GARAGE,,IND-SERVICES,Spoorsingel 42,3134XR,Vlaardingen,NL,51.90453,4.348544
+vendor_b,B-0020,PINOYBALIKBAYANBOX,,TRANSPORT,Merwedestraat 29,3114SW,Schiedam,NL,51.903868,4.407485
+vendor_b,B-0021,SCHEUR TANK CLEANING 15,,TRANSPORT,Tinnegieterstraat 5,3194AL,Hoogvliet Rotterdam,NL,51.871022,4.37816
+vendor_b,B-0022,Almatis,,IND-SERVICES,Theemwseg 30,3197KM,Botlek Rotterdam,NL,51.88607,4.240132
+vendor_b,B-0023,LBC ROTTERDAM B.V.,,STORAGE,Oude Maasweg 4,3197KJ,Botlek Rotterdam,NL,51.885294,4.318909
+vendor_b,B-0024,DE PROBLEEMOPLOSSER,,HQ/OFFICE,Kreekweg 8,3133AZ,Vlaardingen,NL,51.898856,4.329461
+vendor_b,B-0025,Huntsman Holland B.V.,,HQ/OFFICE,Merseyweg 10,3197KG,Botlek Rotterdam,NL,51.885467,4.257524
+vendor_b,B-0026,Lifetime Logistics,,TRANSPORT,Mercuriusstraat 18,,Vlaardingen,NL,51.902779,4.331533
+vendor_b,B-0027,Dräger Marine & Offshore B.V.,,,Berutschipperstraat 1,3194DK,Hoogvliet Rotterdam,NL,51.865614,4.38194
+vendor_b,B-0028,Diamond Flower Information (nl) B.V.,,IND-SERVICES,Klompenmkaerstraat 89,3194DD,Hoogvliet Rotterdam,NL,51.869255,4.375668
+vendor_b,B-0029,Noordzee Tank Cleaning 13,,IND-SERVICES,Petroleumweg 126,,Vondelingenplaat Rotterdam,NL,51.877935,4.358405
+vendor_b,B-0030,Tunderman,,TRANSPORT,Nieuwesluisweg 184,3197KV,Botlek Rotterdam,NL,51.868991,4.257998
+vendor_b,B-0031,Tuppens,,IND-SERVICES,Jan van Galenstraat,3115JG,Schiedam,NL,51.904575,4.376467
+vendor_b,B-0032,Barista Technoloyg Bv,,MFG,Kotterstraat 14,3133KW,Vlaardingen,NL,51.898847,4.314463
+vendor_b,B-0033,Zeilmakerij Bax Rotterdam,,,Suikerbakkerstraat 36,3194AK,Hoogvliet Rotterdam,NL,51.868625,4.377818
+vendor_b,B-0034,Intenrational transport line,,TRANSPORT,Mandenmakerstraat 25,3194DA,Hoogvliet Rotterdam,NL,51.866818,4.380136
+vendor_b,B-0035,Clg Consolidatio n& Logistics B.v.,,TRANSPORT,Shannonweg 84,3197LH,Botlek Rotterdam,NL,51.877119,4.243485
+vendor_b,B-0036,Allround Koeriers,,TRANSPORT,Mandenmakerstraat 76,,Hoogvliet Rotterdam,NL,51.866913,4.377857
+vendor_b,B-0037,A & M Recycling Rotterdam,,UTILITY,Montrealweg 120,3197KH,Botlek Rotterdam,NL,51.881969,4.262555
+vendor_b,B-0038,Amroges,,STORAGE,Oude Maasweg 6,3197KJ,Botlek Rotterdam,NL,51.884189,4.3184
+vendor_b,B-0039,Scheur Supply 14,,MFG,Botlekweg 121,3197KA,Botlek Rotterdam,NL,51.876233,4.30211
+vendor_b,B-0040,ExxonMobil,,MFG,Welplaatweg 12,3197KS,Botlek Rotterdam,NL,51.874863,4.283394
+vendor_b,B-0041,Rometal,,MFG,Quarantaineweg 10,3089KP,Rotterdam,NL,51.895549,4.40779
+vendor_b,B-0042,Mega Containers,,TRANSPORT,Koningin Wilhelminahaven NZ 11,3134KE,Vlaardingen,NL,51.927187,4.272012
+vendor_b,B-0043,E-reon B.v. Rotterdam,,IND-SERVICES,Steenhouwerstraat 76,,Hoogvliet Rotterdam,NL,51.873025,4.376979
+vendor_b,B-0044,Scheur Tank Cleaning 4 B.V.,,MFG,Petroluemweg 50,3196KD,Vondelingenplaat Rotterdam,NL,51.884426,4.36283
+vendor_b,B-0045,Onderhoudsbedrijf R Van Der Voorde B.V.,,IND-SERVICES,Hollemarestraat 55,3238XG,Zwartewaal,NL,51.882095,4.217337
+vendor_b,B-0046,Majrada,,DISTRIBUTION,Fortunaweg 26,3113AN,Schiedam,NL,51.904875,4.411331
+vendor_b,B-0047,Rbm Engineering Services,,IND-SERVICES,Olviier van Noortlaan 120,3133AT,Vlaardingen,NL,51.899757,4.341504
+vendor_b,B-0048,HHDB,,HQ/OFFICE,Vestaplein 14,3089RK,Rotterdam,NL,51.895864,4.419335
+vendor_b,B-0049,Combi Terminal Twente Rotterdam,,TRANSPORT,Butaanweg 7,3196KC,Vondelingenplaat Rotterdam,NL,51.894492,4.373255
+vendor_b,B-0050,C.k. B.v.,,DISTRIBUTION,Pastoriestraat 1,3195HT,Pernis Rotterdam,NL,51.886184,4.398763
+vendor_b,B-0051,Botlek Terminal Waalhaven,,TRANSPORT,Nieuwesluisweg 268,3197KV,Botlek Rotterdam,NL,51.87796,4.238412
+vendor_b,B-0052,Combidxe Tools B.v.,,HQ/OFFICE,Nieuwe Waterwegstraat 5,3115HE,Schiedam,NL,51.903234,4.385991
+vendor_b,B-0053,Pcs,,STORAGE,Streefwaalseweg 10,3195KN,Pernis Rotterdam,NL,51.884416,4.396259
+vendor_b,B-0054,PTB,,TRANSPORT,Engel de Merlestraat,3218BJ,Heenvliet,NL,51.865202,4.245418
+vendor_b,B-0055,Hartel Crane 16,,MFG,Botlekweg 490,3197KA,Botlek Rotterdam,NL,51.939848,4.355551
+vendor_b,B-0056,SECURE DYNAMIC IT DIENSTEN,,IND-SERVICES,Stoomloggerweg 8,3133KT,Vlaardingen,NL,51.89783,4.314658
+vendor_b,B-0057,Dakalux (showroom) B.V.,,MFG,Mandenmakerstraat 102,,Hoogvliet Rotterdam,NL,51.866449,4.375921
+vendor_b,B-0058,Sikkens Zuid-Holland Rotterdam,,HQ/OFFICE,Energieweg 48,3133EC,Vlaardingen,NL,51.902474,4.326046
+vendor_b,B-0059,Waterweg Tank Cleaning 2 B.V.,,TRANSPORT,Pastoriestraat 1,3195HT,Pernis Rotterdam,NL,51.885702,4.401207
+vendor_b,B-0060,Rotork,,MFG,Mandenmakerstraat 45,3194DA,Hoogvliet Rotterdam,NL,51.867381,4.376445
+vendor_b,B-0061,Lucerra Rotterdam,,,Mercuriusstraat,3133EN,Vlaardingen,NL,51.901699,4.328998
+vendor_b,B-0062,Deverzendservice B.V.,,TRANSPORT,Gridee 22,3191EE,Hoogvliet Rotterdam,NL,51.865991,4.35549
+vendor_b,B-0063,Burando Custosm Services,,TRANSPORT,Arie den Toomweg 37,3089KA,Rotterdam,NL,51.887547,4.420455
+vendor_b,B-0064,Ramlab,,MFG,RDM-plein 12,3089JT,Rotterdam,NL,51.897849,4.418412
+vendor_b,B-0065,ExxonMobil Nederland B.V.,,HQ/OFFICE,Botlekweg 121,3197KA,Botlek Rotterdam,NL,51.870453,4.300889
+vendor_b,B-0066,Maasstad Sealings,,MFG,Hoefsmisdtraat 40,3194AA,Hoogvliet Rotterdam,NL,51.871707,4.373869
+vendor_b,B-0067,De Staalbroeders,,IND-SERVICES,Marconistraat 7,3133KL,Vlaardingen,NL,51.90336,4.30994
+vendor_b,B-0068,Route7 Transport,,TRANSPORT,4e Industriestraat 37,3133EK,Vlaardingen,NL,51.904637,4.330824
+vendor_b,B-0069,Van De Graaf Metaal,,MFG,3e Industriestraat 8,3133EJ,Vlaardingen,NL,51.902476,4.332089
+vendor_b,B-0070,Koole Tankstorage Pernis,,IND-SERVICES,Tankhoofd 2,3196KE,Vondelingenplaat Rotterdam,NL,51.89181,4.338086
+vendor_b,B-0071,Van Der Kaa Int. Transportbedrijf B.V.,,TRANSPORT,Marco Polostraat 16,3165AL,Rotterdam-Albrandswaard,NL,51.872028,4.418602
+vendor_b,B-0072,Jareno,,MFG,Taanderijstraat 7,,Vlaardingen,NL,51.904242,4.330864
+vendor_b,B-0073,Reefer Sales Europe B.V.,,MFG,Bunschotenweg 200,3089KC,Rotterdam,NL,51.890405,4.404178
+vendor_b,B-0074,Caland,,IND-SERVICES,Welplaatweg 115,,Botlek Rotterdam,NL,51.881372,4.305066
+vendor_b,B-0075,Organik Kimya Netherlands,,STORAGE,Chemieweg 7,,Botlek Rotterdam,NL,51.872898,4.405281
+vendor_b,B-0076,Boston Petroleum Holdings B.v.,,DISTRIBUTION,Nieuwesluisweg 202,,Botlek Rotterdam,NL,51.871445,4.251614
+vendor_b,B-0077,VLS-Group BV,,IND-SERVICES,Propaanweg 75,,Vondelingenplaat Rotterdam,NL,51.891157,4.368254
+vendor_b,B-0078,Mersen Benelux B.v.,,DISTRIBUTION,Mercuriusweg 4,3113AR,Schiedam,NL,51.904797,4.412932
+vendor_b,B-0079,Cultieflex,,,Pottebakkerstraat 21,3194AD,Hoogvliet Rotterdam,NL,51.872943,4.375472
+vendor_b,B-0080,Gevelrenovatie En Onderhoud Rijnmnod,,IND-SERVICES,Steenhouwerstraat 102,,Hoogvliet Rotterdam,NL,51.873322,4.376017
+vendor_b,B-0081,Lab Medical Logistics,,TRANSPORT,Pastoriestraat 1,3195HT,Pernis Rotterdam,NL,51.886178,4.398737
+vendor_b,B-0082,Asphalt Production Rotterdam Rijnmond Bv,,IND-SERVICES,Vondelingenweg 550,3196KK,Vondelingenplaat Rotterdam,NL,51.889034,4.326499
+vendor_b,B-0083,4AllBusiness Telecom,,MFG,Jan van Galenstraat,3115JG,Schiedam,NL,51.903582,4.37466
+vendor_b,B-0084,GHS FLUID POWER BV,,IND-SERVICES,Heliniumweg 8,3133AX,Vlaardingen,NL,51.899211,4.332467
+vendor_b,B-0085,Nofagroup Nofalab,,IND-SERVICES,Jan van Galenstraat 41,3115JG,Schiedam,NL,51.871054,4.453789
+vendor_b,B-0086,Stainless,,,George Stephensonweg 27,3133KJ,Vlaardingen,NL,51.903739,4.313396
+vendor_b,B-0087,Unifol Logistics,,STORAGE,Odue Maasweg 4,3197KJ,Botlek Rotterdam,NL,51.88497,4.317138
+vendor_b,B-0088,ROMERS TRANSPORT,,TRANSPORT,Merseyweg,3197KG,Botlek Rotterdam,NL,51.899916,4.232817
+vendor_b,B-0089,Linde,,IND-SERVICES,Botlekweg 169,3197KA,Botlek Rotterdam,NL,51.892816,4.263234
+vendor_b,B-0090,Broekman Distriport,,TRANSPORT,Mannheimweg,3197LR,Botlek Rotterdam,NL,51.889696,4.239018
+vendor_b,B-0091,Optimaal Computers B.V.,,IND-SERVICES,Oude Wal 53,3193EM,Hoogvliet Rotterdam,NL,51.87137,4.353215
+vendor_b,B-0092,Roterdam Port,,TRANSPORT,Merseyweg 70,3197KG,Botlek Rotterdam,NL,51.89936,4.234734
+vendor_b,B-0093,Groothandel & Goedkoop (g.g. & G.),,,Mendelssohnplein 30,3131RH,Vlaardingen,NL,51.90374,4.338152
+vendor_b,B-0094,"Emerald Kalama Chemical,",,,Montrealweg 15,,Botlek Rotterdam,NL,51.886547,4.26075
+vendor_b,B-0095,Brand Energy Service B. V.,,MFG,George Stephensonweg 15,3133KJ,Vlaardingen,NL,51.903422,4.316641
+vendor_b,B-0096,Ctg LogisticsB v,,TRANSPORT,Propaanweg 53,,Vondelingenplaat Rotterdam,NL,51.892345,4.372472
+vendor_b,B-0097,Bytecontrol B.V.,,IND-SERVICES,Nieuwe Wetering 102,3194TB,Hoogvliet Rotterdam,NL,51.864917,4.375863
+vendor_b,B-0098,Pentrade Fmcg Distribution Rotterdam,,DISTRIBUTION,Nieuwesluisweg 102,3197KV,Botlek Rotterdam,NL,51.867305,4.269976
+vendor_b,B-0099,Service Terminal Eemhaven B.V.,,HQ/OFFICE,Bunschotenweg 134,3089KC,Rotterdam,NL,51.888433,4.4107
+vendor_b,B-0100,Ecodor,,DISTRIBUTION,3e Industriestraat 23,3133EJ,Vlaardingen,NL,51.903587,4.331154
+vendor_b,B-0101,De Rijke Transport B.V.,,TRANSPORT,Shannonweg 11,3197LG,Botlek Rotterdam,NL,51.869595,4.261183
+vendor_b,B-0102,SGS ENVIRONMENTAL ANALYTICS,,IND-SERVICES,Tinneigeterstraat 3,3194AL,Hoogvliet Rotterdam,NL,51.872214,4.378922
+vendor_b,B-0103,Welplaat Cold Store,,STORAGE,Maassluissedijk 179,,Vlaardingen,NL,51.896039,4.301564
+vendor_b,B-0104,Rijnmond Marine 8,,TRANSPORT,Petroleumweg 46,3196KD,Vondelingenplaat Rotterdam,NL,51.892406,4.357662
+vendor_b,B-0105,PCNBV.NL,,HQ/OFFICE,Schiedamsedijk 77,,Vlaardingen,NL,51.905408,4.36591
+vendor_b,B-0106,MGVDHB,,MFG,Henry Fordstraat 17,3238BE,Zwartewaal,NL,51.880034,4.222361
+vendor_b,B-0107,G.b.i. Transport,,TRANSPORT,Leerlooierstraat 52,3194AB,Hoogvliet Rotterdam,NL,51.872638,4.372493
+vendor_b,B-0108,Kroonbrau,,,James Wattweg 20,3133KK,Vlaardingen,NL,51.901239,4.313793
+vendor_b,B-0109,Civiel Flexuit,,IND-SERVICES,Fidessapad 7,,Hoogvliet Rotterdam,NL,51.871345,4.346138
+vendor_b,B-0110,Ats Trading - Rijplaten Rotterdam,,DISTRIBUTION,Schiedamsedijk 72,3134KK,Vlaardingen,NL,51.904166,4.368733
+vendor_b,B-0111,Muehlhan  - staalconservering steigerbouw rope access B.V.,,HQ/OFFICE,James Wattweg 26,3133KK,Vlaardingen,NL,51.944778,4.364281
+vendor_b,B-0112,Cargo Bridge,,TRANSPORT,Klompenmakerstraat 2,,Hoogvliet Rotterdam,NL,51.867589,4.380786
+vendor_b,B-0113,Combined Barge Operators C.b.o. B.v. Rotterdam,,TRANSPORT,Torontostraat 20,3197KN,Botlek Rotterdam,NL,51.892203,4.28332
+vendor_b,B-0114,He-logistics Bv Transport Logistics,,TRANSPORT,Nieuwe Langeweg 165,3194DC,Hoogvliet Rotterdam,NL,51.868883,4.369145
+vendor_b,B-0115,Van Vliet,,HQ/OFFICE,Henry Fordstraat 17,3238BE,Zwartewaal,NL,51.880118,4.222821
+vendor_b,B-0116,Maverick Valves Manufact. B.v.,,,Jan van Galenstraat,3115JG,Schiedam,NL,51.904569,4.377791
+vendor_b,B-0117,Rijnmond Cold Store 24 Rotterdam,,IND-SERVICES,Wouddijk 6,3238LG,Zwartewaal,NL,51.876935,4.208063
+vendor_b,B-0118,CARU Containers Needrland,,MFG,Seattleweg 34,3195ND,Pernis Rotterdam,NL,51.876884,4.39702
+vendor_b,B-0119,WS2,,MFG,Wouddijk 6,,Zwartewaal,NL,51.874393,4.214675
+vendor_b,B-0120,Delta Recycling 19 B.V.,,IND-SERVICES,Petroleumweg 54,3196KD,Vondelingenplaat Rotterdam,NL,51.917544,4.242168
+vendor_b,B-0121,D & R Staal,,MFG,Steenhouwerstraat 44,3194AG,Hoogvliet Rotterdam,NL,51.871246,4.378664
+vendor_b,B-0122,FASHIONSTORE4YOU,,IND-SERVICES,Dwarsweg 40,3181HG,Rozenburg,NL,51.902957,4.238326
+vendor_b,B-0123,Osundalo Soalr Systems,,HQ/OFFICE,Abel Tasmanstraat 61,3165AM,Rotterdam-Albrandswaard,NL,51.867654,4.41192
+vendor_b,B-0124,Control Systems Bv Csi,,,3e Industriestraat 25,3133EJ,Vlaardingen,NL,51.903772,4.330907
+vendor_b,B-0125,Berlognshipping,,TRANSPORT,Chemieweg 15,3197KC,Botlek Rotterdam,NL,51.876217,4.271394
+vendor_b,B-0126,WERK DTC,,DISTRIBUTION,Bunschotenweg 110,3089KC,Rotterdam,NL,51.889058,4.414662
+vendor_b,B-0127,Tailored Solutions,,IND-SERVICES,Olivier van Noortlaan 120,3133AT,Vlaardingen,NL,51.900057,4.340874
+vendor_b,B-0128,Synthesis,,HQ/OFFICE,Maasboulevard 57,3114HC,Schiedam,NL,51.90301,4.40781
+vendor_b,B-0129,Satra Transport,,TRANSPORT,Taanderijstraat 25,,Vlaardingen,NL,51.904979,4.327314
+vendor_b,B-0130,De Jong Transport,,,Oranjelaan 43,,Rozenburg,NL,51.903178,4.241645
+vendor_b,B-0131,MADE BY MILA,,MFG,Hoefsmidstraat 41,3194AA,Hoogvliet Rotterdam,NL,51.872135,4.372286
+vendor_b,B-0132,RAP Technologies,,IND-SERVICES,RDM-plein 12,3089JT,Rotterdam,NL,51.898412,4.418767
+vendor_b,B-0133,Cerexagri Werk B.V.,,HQ/OFFICE,Tankhoofd 2,3196KE,Vondelingenplaat Rotterdam,NL,51.892113,4.33851
+vendor_b,B-0134,Libbenga Staalbouw Bv Rotterdam,,MFG,Kotterstraat 20,3133KW,Vlaardingen,NL,51.898484,4.315407
+vendor_b,B-0135,Wdv Bedrijfskleding,,IND-SERVICES,Bunschotenweg 141,3089KB,Rotterdam,NL,51.890151,4.405622
+vendor_b,B-0136,Kabelbeschermbuis,,DISTRIBUTION,Mercuriusstraat 26,3133EN,Vlaardingen,NL,51.933939,4.322135
+vendor_b,B-0137,Air Liquide Porthos Cryocap H2 Rotterdam,,IND-SERVICES,Merseyweg 10,,Botlek Rotterdam,NL,51.884653,4.256682
+vendor_b,B-0138,Vodafone Nederland B.V.,,HQ/OFFICE,Binnenban 52,,Hoogvliet Rotterdam,NL,51.865726,4.354844
+vendor_b,B-0139,Hooymeijer,,TRANSPORT,George Stephensonweg 25,3133KJ,Vlaardingen,NL,51.903559,4.313394
+vendor_b,B-0140,KARL GROSS INTERNATIONAL,,TRANSPORT,Willem Barentszstraat 27,3165AA,Rotterdam-Albrandswaard,NL,51.869127,4.418157
+vendor_b,B-0141,Ballast Nedam Industriebouw Rotterdam,,IND-SERVICES,Welplaathoek 20,3197KP,Botlek Rotterdam,NL,51.870129,4.279941
+vendor_b,B-0142,Uvarovsk,,STORAGE,Welplaatweg 26,3197KS,Botlek Rotterdam,NL,51.878904,4.282459
+vendor_b,B-0143,"Openwebhost - Websites, Applicaties & Netwerken Met Open Source",,IND-SERVICES,Holelmarestraat 13,3238XE,Zwartewaal,NL,51.880734,4.221103
+vendor_b,B-0144,Mmamoet,,TRANSPORT,Karel Doormanweg 43,,Schiedam,NL,51.90229,4.37181
+vendor_b,B-0145,BP Pernis,,MFG,Petroleumweg 46,3196KD,Vondelingenplaat Rotterdam,NL,51.887939,4.353204
+vendor_b,B-0146,Westdijk Stevedoring,,TRANSPORT,Koningin Wilhelminahaven NZ 11,3134KE,Vlaardingen,NL,51.904228,4.352089
+vendor_b,B-0147,Jeroen,,,Klompenmakerstraat 59,3194DD,Hoogvliet Rotterdam,NL,51.867633,4.378635
+vendor_b,B-0148,Hendrik Veder B.V.,,,Eemhavenweg 127,3089KE,Rotterdam,NL,51.894038,4.40215
+vendor_b,B-0149,Touch & Go,,HQ/OFFICE,Kreekweg 18,3133AZ,Vlaardingen,NL,51.899377,4.3299
+vendor_b,B-0150,Wesdorp Transport Rotterdam,,TRANSPORT,Nieuwe Wetering 173,3194TB,Hoogvliet Rotterdam,NL,51.866303,4.373554
+vendor_b,B-0151,Rte Logistics Bv,,,Westgeulstraat 6,3197LD,Botlek Rotterdam,NL,51.879064,4.322734
+vendor_b,B-0152,WNB,,MFG,Havenstraat 24,3115HD,Schiedam,NL,51.900578,4.397403
+vendor_b,B-0153,Pod Logistics And Warehousing,,TRANSPORT,Nieuwesluisweg 190,3197KV,Botlek Rotterdam,NL,51.868881,4.256273
+vendor_b,B-0154,Mega Transport,,HQ/OFFICE,Koningin Wilhelminahaven NZ 11,3134KE,Vlaardingen,NL,51.905175,4.350157
+vendor_b,B-0155,Peinemann,,HQ/OFFICE,Nieuwe Langeweg 40,3194DB,Hoogvliet Rotterdam,NL,51.869326,4.371524
+vendor_b,B-0156,Forteck,,IND-SERVICES,Steenhouwerstraat 19,,Hoogvliet Rotterdam,NL,51.872705,4.378006
+vendor_b,B-0157,Inspine Netherlands,,DISTRIBUTION,Havenstraat 30,3115HD,Schiedam,NL,51.875706,4.387596
+vendor_b,B-0158,Alba Components,,DISTRIBUTION,3e Industriestraat 25,3133EJ,Vlaardingen,NL,51.903867,4.331371
+vendor_b,B-0159,Uct Termina lWaalhaven,,TRANSPORT,Bunschotenweg 58,3089KC,Rotterdam,NL,51.886305,4.417171
+vendor_b,B-0160,Damen Verolme Rotterdam,,HQ/OFFICE,Professor Gerbrandyweg 25,3197KK,Botlek Rotterdam,NL,51.892476,4.293376
+vendor_b,B-0161,Plate Logistics B.v De,,MFG,Chemieweg 15,3197KC,Botlek Rotterdam,NL,51.878785,4.271177
+vendor_b,B-0162,Tendenz Rotterdam,,HQ/OFFICE,Hoefsmidstraat 41,3194AA,Hoogvliet Rotterdam,NL,51.872454,4.371512
+vendor_b,B-0163,Allways Cooling,,DISTRIBUTION,Klompenmakerstraat 49,3194DD,Hoogvliet Rotterdam,NL,51.868649,4.378051
+vendor_b,B-0164,Pwb Inspectie & Agenturen B.v.,,HQ/OFFICE,Klompenmakerstraat 135,3194DD,Hoogvliet Rotterdam,NL,51.869606,4.373856
+vendor_b,B-0165,Container Hotel B.V.,,,Bunschotenweg 145,3089KB,Rotterdam,NL,51.890583,4.40487
+vendor_b,B-0166,Cargo Terminal Gadering B.V.,,,Propaanweg 75,3196KH,Vondelingenplaat Rotterdam,NL,51.891164,4.370587
+vendor_b,B-0167,CENTRUM BENELUX B.V,,DISTRIBUTION,Taanderijstraat 11,3133ET,Vlaardingen,NL,51.903767,4.330898
+vendor_b,B-0168,FPSB,,,Steenhouwerstraat 78,3194AG,Hoogvliet Rotterdam,NL,51.873291,4.375802
+vendor_b,B-0169,Vopak Terminal TTR BV,,TRANSPORT,Quebecstraat 1,3197KL,Botlek Rotterdam,NL,51.894384,4.280526
+vendor_b,B-0170,EPB,,MFG,James Wattweg 70,3133KK,Vlaardingen,NL,51.902631,4.307401
+vendor_b,B-0171,UrbanR eef,,IND-SERVICES,RDMp-lein 12,3089JT,Rotterdam,NL,51.898969,4.418433
+vendor_b,B-0172,Filtered Media,,IND-SERVICES,Hollemarestraat,3238XE,Zwartewaal,NL,51.881351,4.220614
+vendor_b,B-0173,Progeco B.V.,,TRANSPORT,Eemhaevnweg 99,3089KE,Rotterdam,NL,51.894308,4.403538
+vendor_b,B-0174,Haven Rotterdam,,HQ/OFFICE,Wesgteulstraat 5,3197LD,Botlek Rotterdam,NL,51.877871,4.322919
+vendor_b,B-0175,A.c.t. Logistics,,TRANSPORT,Hoefsmidstraat 41,3194AA,Hoogvliet Rotterdam,NL,51.872032,4.372099
+vendor_b,B-0176,Scheur Recycling,,MFG,1e Welplaatdwarsweg 2,3197KT,Botlek Rotterdam,NL,51.881536,4.289762
+vendor_b,B-0177,Waterweg Bulk Handling 23 B.V.,,IND-SERVICES,Maasboulevard 25,3133AK,Vlaardingen,NL,51.895702,4.340144
+vendor_b,B-0178,Marine Care,,MFG,Oude Maasweg 35,3197KJ,Botlek Rotterdam,NL,51.871998,4.325131
+vendor_b,B-0179,Exxno Mobil Jetty 2,,STORAGE,Plaatweg 30,3197KW,Botlek Rotterdam,NL,51.868471,4.309341
+vendor_b,B-0180,OFFSHORE ENERGY - GREEN MARINE,,TRANSPORT,Jan van Galenstraat 56,3115JG,Schiedam,NL,51.904977,4.375665
+vendor_b,B-0181,Combi Terminal Twnete CTT-Rotterdam,,STORAGE,Propaanweg 75,3196KH,Vondelingenplaat Rotterdam,NL,51.892921,4.368471
+vendor_b,B-0182,Vladex,,DISTRIBUTION,Nieuwesluisweg 226,3197KV,Botlek Rotterdam,NL,51.872476,4.246983
+vendor_b,B-0183,rijnmond Gas,,IND-SERVICES,Stoomloggerweg 3,,Vlaardingen,NL,51.898368,4.313383
+vendor_b,B-0184,BLUE OCEAN BROKERS BV,,TRANSPORT,Klompenmakerstraat 89,3194DD,Hoogvliet Rotterdam,NL,51.86912,4.37473
+vendor_b,B-0185,Poly Fender Systems,,MFG,Energieweg 46,3133EC,Vlaardingen,NL,51.902265,4.325139
+vendor_b,B-0186,Central Shipping (holland) B.v.,,TRANSPORT,Hoefsmidsrtaat 41,3194AA,Hoogvliet Rotterdam,NL,51.872267,4.372441
+vendor_b,B-0187,Suntop Europe B.v Baosen,,HQ/OFFICE,Seattleweg 1,,Pernis Rotterdam,NL,51.875149,4.409442
+vendor_b,B-0188,Eotc,,HQ/OFFICE,Oudelandseweg 5,3194AR,Hoogvliet Rotterdam,NL,51.87126,4.374727
+vendor_b,B-0189,OHB,,DISTRIBUTION,Mercuriusweg 14,3113AR,Schiedam,NL,51.903043,4.412647
+vendor_b,B-0190,"A.j. Barendregt ""gww""",,IND-SERVICES,Slotvalkensteinsedijk 60,3176PP,Poortugaal,NL,51.866316,4.406237
+vendor_b,B-0191,Novadock Rotterdam,,MFG,Deltaweg 148,3133KM,Vlaardingen,NL,51.900314,4.335679
+vendor_b,B-0192,Hoefnagel Sportprijzen Rotterdam,,STORAGE,Marconistraat 7,3133KL,Vlaardingen,NL,51.903193,4.310132
+vendor_b,B-0193,Jansven Bouwservice Jansven Beotnboringen,,IND-SERVICES,Pastoriedijk 394,3195HN,Pernis Rotterdam,NL,51.892093,4.387353
+vendor_b,B-0194,Schweisserteam Benelux,,HQ/OFFICE,Steenhouwerstraat 74,,Hoogvliet Rotterdam,NL,51.873404,4.375368
+vendor_b,B-0195,Uxit,,HQ/OFFICE,Mercuriusweg 12,3113AR,Schiedam,NL,51.90475,4.412554
+vendor_b,B-0196,Ctg Trnasport Bv,,TRANSPORT,Butaanweg 5,,Vondelingenplaat Rotterdam,NL,51.917754,4.387738
+vendor_b,B-0197,Jeeps And More,,HQ/OFFICE,Energieweg,3133EC,Vlaardingen,NL,51.90352,4.326355
+vendor_b,B-0198,Brielse,,STORAGE,Beneluxpad,,Schiedam,NL,51.899024,4.365628
+vendor_b,B-0199,Koster,,IND-SERVICES,Dennenhof 5,3181BD,Rozenburg,NL,51.901415,4.258971
+vendor_b,B-0200,Welplaat Crane Hire 22 B.V.,,TRANSPORT,Vondelingenweg 545,3196KK,Vondelingenplaat Rotterdam,NL,51.88441,4.325842
+vendor_b,B-0201,Polaris360,,HQ/OFFICE,Cremerstraat 124,,Pernis Rotterdam,NL,51.890164,4.386193
+vendor_b,B-0202,Technische Handelsonderneming J. Hersbach,,DISTRIBUTION,Jan van Galenstraat 55,,Schiedam,NL,51.902888,4.374877
+vendor_b,B-0203,VAN AKEN & BACKER MEUBELMAKERIJ,,,Bellstraat 2,3133KE,Vlaardingen,NL,51.903126,4.314893
+vendor_b,B-0204,TOGETTHERE FORWARDING AND SHIPPING,,TRANSPORT,Butaanweg,3196KC,Vondelingenplaat Rotterdam,NL,51.894601,4.372153
+vendor_b,B-0205,Строительная Компания В Нидерландах - Bouwmasons,,IND-SERVICES,James Wtatweg 36,3133KK,Vlaardingen,NL,51.90108,4.309858
+vendor_b,B-0206,Shootlight.nl B.V.,,TRANSPORT,Wilhelm Tellhof 71,,Hoogvliet Rotterdam,NL,51.87099,4.362559
+vendor_b,B-0207,Brielse Bulk Hanlding 11,,,Droespolderweg 150,3197LZ,Botlek Rotterdam,NL,51.900063,4.235466
+vendor_b,B-0208,Turbofileservice,,IND-SERVICES,Mandenmakertsraat 116,3194DG,Hoogvliet Rotterdam,NL,51.86733,4.374121
+vendor_b,B-0209,Atlantic Pacific Logistics Bv Netherlands B.V.,,HQ/OFFICE,Butaanweg 5,3196KC,Vondelingenplaat Rotterdam,NL,51.895511,4.370706
+vendor_b,B-0210,Metaal Recycling Visser,,UTILITY,Klompenmakerstraat 105,3194DD,Hoogvliet Rotterdam,NL,51.869239,4.374614
+vendor_b,B-0211,S. POST TRANSPORT B.V.,,TRANSPORT,Mercuriusweg 12,3113AR,Schiedam,NL,51.903926,4.412007
+vendor_b,B-0212,Biofuels 3 Rijnmond,,TRANSPORT,Botlekstraat 2,3197KA,Botlek Rotterdam,NL,51.914681,4.248411
+vendor_b,B-0213,"Thermoprobe, Inc. :: Portable Measurement For Petroleum, Bulk Liquids And Laboratory B.V.",,MFG,Pottebakkerstraat 15,3194AD,Hoogvliet Rotterdam,NL,51.872291,4.375167
+vendor_b,B-0214,EXXONMOBIL CHEMICAL,,IND-SERVICES,Botlekweg 121,3197KA,Botlek Rotterdam,NL,51.87078,4.301534
+vendor_b,B-0215,I-teq B.v. Rotterdam,,HQ/OFFICE,Koningin Wilhelminahaven ZZ,3134KG,Vlaardingen,NL,51.903212,4.352229
+vendor_b,B-0216,Transportbemiddeling En Transport D.w.t.,,TRANSPORT,Parsifalstraat 1,3194WD,Hoogvliet Rotterdam,NL,51.867106,4.360783
+vendor_b,B-0217,Usocoer Bv,,DISTRIBUTION,Hoefsmidstraat 41,3194AA,Hoogvliet Rotterdam,NL,51.872342,4.372539
+vendor_b,B-0218,P2s B.v.,,IND-SERVICES,Platte Drogedijk 6,3194KD,Hoogvliet Rotterdam,NL,51.865756,4.376192
+vendor_b,B-0219,Afvalbrengpunt Vlaardingen,,,Kreekweg 76,3133AZ,Vlaardingen,NL,51.898291,4.330513
+vendor_b,B-0220,Inspectorate Netherlands BV,,IND-SERVICES,Pertoleumweg 30,3196KD,Vondelingenplaat Rotterdam,NL,51.895373,4.348434
+vendor_b,B-0221,NoordzeeM arine Supply 7,,MFG,Botlekweg 121,3197KA,Botlek Rotterdam,NL,51.87538,4.296156
+vendor_b,B-0222,NMPS2,,STORAGE,Coolwijkseweg 13,3218VC,Heenvliet,NL,51.870564,4.245435
+vendor_b,B-0223,Trapeze Software Nederland,,HQ/OFFICE,Nieuwedijk 30,3195GE,Pernis Rotterdam,NL,51.893722,4.387285
+vendor_b,B-0224,RBC,,STORAGE,Westgeulstraat 6,3197LD,Botlek Rotterdam,NL,51.879146,4.323033
+vendor_b,B-0225,Marinetrans,,TRANSPORT,Bunschotenweg,3089KC,Rotterdam,NL,51.889997,4.408932
+vendor_b,B-0226,Transport & Koeriersdiensten Bv Dnz,,TRANSPORT,Nieuwesluisweg 202,3197KV,Botlek Rotterdam,NL,51.870739,4.251741
+vendor_b,B-0227,Vg Energy B.v.,,DISTRIBUTION,Jan van Galenstraat 33,3115JG,Schiedam,NL,51.904187,4.376063
+vendor_b,B-0228,Kombirail Bv,,TRANSPORT,Oudelandseweg 21,,Hoogvliet Rotterdam,NL,51.871944,4.371926
+vendor_b,B-0229,Mt Cobaltawter,,HQ/OFFICE,Torontostraat 19,3197KN,Botlek Rotterdam,NL,51.889284,4.285308
+vendor_b,B-0230,Pro6com B.v.,,IND-SERVICES,van Beethovensingel 126,,Vlaardingen,NL,51.90476,4.332783
+vendor_b,B-0231,Nam Magazijn West,,HQ/OFFICE,Propaanweg 18,,Vondelingenplaat Rotterdam,NL,51.890053,4.374469
+vendor_b,B-0232,SSC CONSOLIDATION,,STORAGE,Butaanweg 5,3196KC,Vondelingenplaat Rotterdam,NL,51.894839,4.370339
+vendor_b,B-0233,Sti Services,,IND-SERVICES,Waddingswaard 66,3176XD,Poortugaal,NL,51.864348,4.392412
+vendor_b,B-0234,HMRB,,DISTRIBUTION,Marconistraat 3,3133KL,Vlaardingen,NL,51.904118,4.310746
+vendor_b,B-0235,Vlaardingen Rotterdam,,,Koggehaevn 3,3133LA,Vlaardingen,NL,51.900468,4.310774
+vendor_b,B-0236,Cordobond Bv,,DISTRIBUTION,Fultonstraat 48,3133KH,Vlaardingen,NL,51.902553,4.310389
+vendor_b,B-0237,Arkema B.V.,,IND-SERVICES,Tankhoofd 10,3196KE,Vondelingenplaat Rotterdam,NL,51.892303,4.337719
+vendor_b,B-0238,Transport En Opslag Bontrans,,STORAGE,Theemsweg 52,,Botlek Rotterdam,NL,51.887534,4.235625
+vendor_b,B-0239,DE MOKKEN PRINTSHOP,,DISTRIBUTION,Sorongstraat 43,3193ER,Hoogvliet Rotterdam,NL,51.908453,4.406091
+vendor_b,B-0240,Bij Lisa,,,Oranjelaan 42,,Rozenburg,NL,51.902774,4.240613
+vendor_b,B-0241,SGS Nederland,,IND-SERVICES,Welplaatweg 12,3197KS,Botlek Rotterdam,NL,51.874058,4.279226
+vendor_b,B-0242,Logwise Transport,,TRANSPORT,Shannonweg 15,,Botlek Rotterdam,NL,51.872257,4.259947
+vendor_b,B-0243,Chlin Cosmetics,,DISTRIBUTION,Mandenmakerstraat 102,3194DG,Hoogvliet Rotterdam,NL,51.867725,4.374859
+vendor_b,B-0244,HM Group Rotterdam,,TRANSPORT,George Stephensonweg 25,3133KJ,Vlaardingen,NL,51.903202,4.313132
+vendor_b,B-0245,R.e.verhuur En Transport,,TRANSPORT,Murraystraat 2,3195VJ,Pernis Rotterdam,NL,51.889068,4.386592

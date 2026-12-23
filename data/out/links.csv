@@ -1,0 +1,487 @@
+PortNumber,LocNumber,link_type,gers_id,place_name,score,s_name,s_dist,s_occ,distance_m
+vendor_a,A-0001,place,65c95b38-e143-4fa0-9dcc-3f9d570620b3,Donna Food,0.7806,1.0,0.6021,0.5,199.0
+vendor_a,A-0002,place,bbaeca94-925f-4ca0-9ed9-a39738ecb91e,rijnmond Gas bv ,0.8918,1.0,0.9726,0.5,13.7
+vendor_a,A-0003,place,a91e3b2d-c28e-4d40-abf0-b2818dfd6a76,Ghs Fluid Power Bv,0.891,1.0,0.9702,0.5,14.9
+vendor_a,A-0004,place,5ada87ca-6037-42be-9842-77933e151ea1,Action Airco,0.9934,1.0,0.9778,1.0,11.1
+vendor_a,A-0005,place,5a95ac94-067c-41bf-9cc4-bdfa4b07883f,Tenno Media,0.9784,1.0,0.9279,1.0,36.0
+vendor_a,A-0006,place,b5bbef97-c7a3-4f7a-9562-dca15c6e5596,Burando Customs Services,0.8342,0.9167,0.9197,0.5,40.2
+vendor_a,A-0007,place,fe5779e0-1a29-4e19-89eb-56b01f36fd2e,Mirella Meubel,0.89,1.0,0.9666,0.5,16.7
+vendor_a,A-0008,place,a30fede2-90d2-469e-8483-3626f0edcf61,Rbm Engineering Services,0.9893,1.0,0.9644,1.0,17.8
+vendor_a,A-0009,place,e53fc107-a75a-46db-bf99-9eced0548b02,Mammoet,0.9932,1.0,0.9772,1.0,11.4
+vendor_a,A-0010,place,f161ab31-76d3-4015-a7e8-6593b514c9ed,Van De Graaf Metaal,0.977,1.0,0.9234,1.0,38.3
+vendor_a,A-0011,place,3204b604-4509-42d3-a511-81df6699722f,Bytecontrol,0.9452,1.0,0.8175,1.0,91.3
+vendor_a,A-0012,place,4462a01a-f645-417a-bf85-2726b79b1aae,Afvalbrengpunt Gemeente Vlaardingen,0.8852,1.0,0.9505,0.5,24.7
+vendor_a,A-0013,place,2bad5e60-7c83-41a4-9767-f4ff88a9d57c,Koster Solution Partner,0.9341,1.0,0.7802,1.0,109.9
+vendor_a,A-0014,place,3bd4d776-b28a-49ce-849d-88a2cb6fb404,Usocore Bv,0.9871,1.0,0.957,1.0,21.5
+vendor_a,A-0015,place,57505d2a-e6dc-4ee8-a6f7-a685e872dfc3,Vlaardingen,0.9926,1.0,0.9752,1.0,12.4
+vendor_a,A-0016,none,,,,,,,
+vendor_a,A-0017,place,392471bd-6cd3-4713-9b85-a6d353ecee8e,Majrada - Noen Seafood,0.9885,1.0,0.9616,1.0,19.2
+vendor_a,A-0018,place,b31978ff-7b73-4b88-a760-2cd5c079727d,ExxonMobil Contractor Gate,0.9373,1.0,0.7911,1.0,104.4
+vendor_a,A-0019,place,c6084ae5-a2f7-4a63-b69f-4125a65a3c83,Bij Lisa,0.965,1.0,0.8833,1.0,58.4
+vendor_a,A-0020,place,6155fd0e-cb37-492c-98e7-9fe7ed519f6e,Dräger Marine & Offshore,0.9699,1.0,0.8998,1.0,50.1
+vendor_a,A-0021,place,baa539e2-9a47-4eaa-bfd3-02265bdde01d,Peinemann,0.9588,1.0,0.8626,1.0,68.7
+vendor_a,A-0022,place,741d1dfb-74dd-4504-80a8-f5bcf57cad3e,De Staalbroeders,0.9151,1.0,0.7171,1.0,141.5
+vendor_a,A-0023,place,e9633f10-9fbf-41ab-947a-bdac7a12dd68,"Emerald Kalama Chemical, B.V.",0.9769,1.0,0.9231,1.0,38.5
+vendor_a,A-0024,place,508dd6ab-6b67-4a3e-bac0-2d39e4efaaaf,Maasstad Sealings Bv,0.9762,1.0,0.9208,1.0,39.6
+vendor_a,A-0025,place,6e2d2b65-d4ed-4d68-a563-68e5a16d75ca,A.c.t. Logistics,0.9889,1.0,0.9631,1.0,18.5
+vendor_a,A-0026,place,11c9c99c-88fb-41fc-80bb-65bcd5237daf,Jeeps And More,0.9774,1.0,0.9245,1.0,37.7
+vendor_a,A-0027,place,e7103e8b-d8cf-4d4f-872a-575afbd7464f,Polski warsztat vlaardingen msv  garage,0.9823,1.0,0.941,1.0,29.5
+vendor_a,A-0028,place,581df6e4-9d97-421e-b2f0-2750d0978859,CARU Containers Nederland,0.9804,1.0,0.9347,1.0,32.7
+vendor_a,A-0029,place,465d32ea-9ecd-4a37-9e83-c26f89afd78e,Rotterdam Haven,0.9861,1.0,0.9536,1.0,23.2
+vendor_a,A-0030,place,43dd0587-e621-4491-b1f3-4039fceb7fe5,A & M Recycling,0.8806,1.0,0.602,1.0,199.0
+vendor_a,A-0031,place,6c8fb2cb-1263-4ebb-881e-c5c95b9bec76,Box2trade,0.9403,1.0,0.8009,1.0,99.5
+vendor_a,A-0032,place,72b234d7-73bd-48f4-9d70-476d5a5c4f65,Poly Marine Fender Systems,0.8892,1.0,0.9639,0.5,18.0
+vendor_a,A-0033,place,b08124f7-03a9-49ed-a87f-a3b56373eacb,Berlongshipping,0.9177,0.8667,0.9478,1.0,26.1
+vendor_a,A-0034,place,88f54751-5dc1-43ff-9b11-b4eb2020e966,Uvarovsk Terminal,0.9805,1.0,0.9351,1.0,32.5
+vendor_a,A-0035,place,a29a5aa7-53f4-4edc-8d42-aa66cb751766,HM Group,0.9619,1.0,0.8729,1.0,63.6
+vendor_a,A-0036,place,fb798c6f-a607-47e4-89f8-28f1623b9f11,Lab Medical Logistics B.v.,0.9899,1.0,0.9663,1.0,16.8
+vendor_a,A-0037,place,c003d08c-3769-4f4f-a9e1-51380cfd1541,Almatis BV,0.9299,1.0,0.7664,1.0,116.8
+vendor_a,A-0038,place,26e668a9-518a-449d-adcc-2caf90342bef,Uxit,0.9595,1.0,0.8651,1.0,67.4
+vendor_a,A-0039,none,,,,,,,
+vendor_a,A-0040,place,e0a86f82-fa2f-4789-b87d-b71e3cd70eb2,Clg Consolidation & Logistics B.v.,0.9894,1.0,0.9646,1.0,17.7
+vendor_a,A-0041,place,70522786-ebf0-45bd-bbb2-99ccbbdf0308,Ecodor,0.9333,1.0,0.7776,1.0,111.2
+vendor_a,A-0042,none,,,,,,,
+vendor_a,A-0043,none,,,,,,,
+vendor_a,A-0044,place,48a0f459-d068-4141-a88b-a8fec25ba609,Shootlight.nl,0.9594,1.0,0.8646,1.0,67.7
+vendor_a,A-0045,none,,,,,,,
+vendor_a,A-0046,place,cfe72b34-1fd5-4b3f-9172-467c9a18fe75,Greenport Rotterdam B.v.,0.9302,0.8947,0.9427,1.0,28.6
+vendor_a,A-0047,none,,,,,,,
+vendor_a,A-0048,place,2d5a285e-05a7-4b92-9605-85bd0ff145c6,Linde Gas,0.9201,1.0,0.7337,1.0,133.1
+vendor_a,A-0049,place,aa183789-931a-43f7-b88e-3d6c99ba2916,De Probleemoplosser,0.9807,1.0,0.9356,1.0,32.2
+vendor_a,A-0050,place,cde4f11f-1d5a-45ea-b392-6dd2bf06c26f,De Plate Logistics B.v,0.9551,1.0,0.8503,1.0,74.8
+vendor_a,A-0051,place,1d580282-8309-42a8-a790-9818e00f8fb3,Odijk's Handelmaatschappij B.v.,0.9903,1.0,0.9677,1.0,16.2
+vendor_a,A-0052,place,8a2a4c15-8691-4e3b-a8a2-859a236f0c69,I-teq B.v.,0.7812,0.6,0.9373,1.0,31.4
+vendor_a,A-0053,place,9bae5264-2d2e-44d9-a52b-5855e61e743b,Dakalux (showroom),0.9297,0.875,0.9741,1.0,12.9
+vendor_a,A-0054,place,9e68ee90-b04f-4818-ae6f-fa344b8f27f9,Werk Dtc,0.9781,1.0,0.9271,1.0,36.5
+vendor_a,A-0055,place,df7294e7-fcb1-4bae-bd03-5f3b5aa9ed8f,Offshore Energy - Green Marine,0.8319,0.9286,0.8921,0.5,53.9
+vendor_a,A-0056,place,34357596-2e60-4401-831e-cd73eeeeb3c8,"Thermoprobe, Inc. :: Portable Measurement For Petroleum, Bulk Liquids And Laboratory",0.9514,1.0,0.8379,1.0,81.1
+vendor_a,A-0057,place,04a60d5a-aa10-4534-8e5b-7a7218fff0a4,Maverick Valves Manufact. B.v.,0.9918,1.0,0.9726,1.0,13.7
+vendor_a,A-0058,none,,,,,,,
+vendor_a,A-0059,none,,,,,,,
+vendor_a,A-0060,none,,,,,,,
+vendor_a,A-0061,place,fe19a8c0-7ef4-4df7-845c-43f58ca501b0,Staalharderij Dominial B.v.,0.938,1.0,0.7932,1.0,103.4
+vendor_a,A-0062,place,c8e9adf9-4dba-4ef5-aa95-8bb5adfe76d4,Schweisserteam Benelux,0.9829,1.0,0.9431,1.0,28.4
+vendor_a,A-0063,place,c356e622-11a1-464d-b4cd-8bf0201b8500,Dga Vastgoedonderhoud B.v.,0.9791,1.0,0.9302,1.0,34.9
+vendor_a,A-0064,none,,,,,,,
+vendor_a,A-0065,place,97ce551c-5f83-4f88-ab70-db07755aebe6,Osundalo Solar Systems,0.9027,0.9091,0.8272,1.0,86.4
+vendor_a,A-0066,place,8e8e6553-fc92-461a-bba7-2d1f0d8c5264,Exceptioneel Transport Europa,0.982,1.0,0.94,1.0,30.0
+vendor_a,A-0067,place,ec7ec221-749f-483a-b016-dede45418721,Gevelrenovatie En Onderhoud Rijnmond,0.965,1.0,0.8833,1.0,58.4
+vendor_a,A-0068,place,2f467905-db40-4557-b532-aa7603a590b0,Van Aken & Backer Meubelmakerij,0.8417,1.0,0.8056,0.5,97.2
+vendor_a,A-0069,none,,,,,,,
+vendor_a,A-0070,place,f42b13f5-7482-4695-8fe8-2dc4e7fd4309,Central Shipping (holland) B.v.,0.9103,0.9167,0.84,1.0,80.0
+vendor_a,A-0071,place,db931474-5082-4ca5-ae32-49bf6ceb0ad9,Libbenga Staalbouw Bv,0.9908,1.0,0.9693,1.0,15.3
+vendor_a,A-0072,place,9eeaea4b-45e6-4cf5-83fb-93a3a8feac7d,Allways Cooling,0.9585,1.0,0.8618,1.0,69.1
+vendor_a,A-0073,place,bafdb0de-fc8b-4a40-a5e6-d95026d80ad4,Pod Logistics And Warehousing,0.9886,1.0,0.9619,1.0,19.1
+vendor_a,A-0074,place,459f1e93-3499-4a26-8910-b4d8803f372d,Cargo Bridge,0.9915,1.0,0.9717,1.0,14.1
+vendor_a,A-0075,place,38cc3b04-ee6b-425f-b90f-ec8d995f1d0f,Baosen Suntop Europe B.v,0.9594,1.0,0.8648,1.0,67.6
+vendor_a,A-0076,place,1e67c1ef-f47b-4e0d-afa4-ea286615294d,Maasdelta Turnaround Services Bv (mdtas),0.9725,1.0,0.9083,1.0,45.8
+vendor_a,A-0077,none,,,,,,,
+vendor_a,A-0078,place,461f0aa6-c28a-4641-b20d-4363f8e373e7,Container Hotel,0.9829,1.0,0.9432,1.0,28.4
+vendor_a,A-0079,place,908dd6f1-c4d7-4ad1-b6f1-e37cd50f99cf,Boston Petroleum Holdings B.v.,0.9918,1.0,0.9726,1.0,13.7
+vendor_a,A-0080,place,201970c5-f560-4f32-9498-a3b0a9dd3ce9,D & R Staal,0.9784,1.0,0.9281,1.0,35.9
+vendor_a,A-0081,place,572355bf-be0a-4fac-8703-cab7bd88ec4e,Diamond Flower Information (nl),0.9755,1.0,0.9184,1.0,40.8
+vendor_a,A-0082,place,dd5a3cdb-03ca-4f06-9963-4124e2707f5f,Serre Royal Bv,0.9702,1.0,0.9006,1.0,49.7
+vendor_a,A-0083,place,f0b2116a-1e35-49da-b8f6-864b3ceaf8c8,Wesdorp Transport,0.9923,1.0,0.9742,1.0,12.9
+vendor_a,A-0084,none,,,,,,,
+vendor_a,A-0085,place,1f438c41-0254-4298-ac6e-2df6a9a3e2f8,Aludra B.v.,0.9677,1.0,0.8924,1.0,53.8
+vendor_a,A-0086,place,d1b84e7a-9b8b-4561-88cc-894c1766e491,Ramlab,0.9707,1.0,0.9023,1.0,48.8
+vendor_a,A-0087,place,d68e5b15-35c9-4035-b808-0bc165e7322f,Pwb Inspectie & Agenturen B.v.,0.985,1.0,0.95,1.0,25.0
+vendor_a,A-0088,place,e2768ed8-244d-407d-99da-c374afa9869a,Mainfreight,0.9903,1.0,0.9676,1.0,16.2
+vendor_a,A-0089,place,e9faf664-2538-422d-bd2a-f7cb68326d9e,Satra Transport,0.9851,1.0,0.9502,1.0,24.9
+vendor_a,A-0090,place,7217e696-10f6-442d-a7fa-a2f44c587fb1,Vg Energy Storage B.v.,0.9862,1.0,0.9541,1.0,22.9
+vendor_a,A-0091,place,26f7c2da-5ff3-4124-99d0-ae6f96fb2e0a,Dura Vermeer Haven & Industrie,0.8628,1.0,0.8759,0.5,62.0
+vendor_a,A-0092,place,9a877d4b-1d31-48a9-9507-fd4432619dbc,Jeroen Vereecke,0.9841,1.0,0.9471,1.0,26.5
+vendor_a,A-0093,place,a58998a4-9650-434c-8ef0-adcffb92336f,Cultieflex,0.8516,1.0,0.8386,0.5,80.7
+vendor_a,A-0094,place,e365f07d-f31e-4f3e-a3af-3ef7162951ea,Hoefnagel Metals Recycling B.v.,0.9892,1.0,0.9639,1.0,18.0
+vendor_a,A-0095,place,9b6b659c-fe9b-43b1-a870-aadec3d9d319,Roterdam Port,0.8397,1.0,0.7991,0.5,100.4
+vendor_a,A-0096,place,3563f49f-7be5-4db5-9f34-6475721a394f,Route7 Transport,0.9801,1.0,0.9337,1.0,33.2
+vendor_a,A-0097,place,28e29a2d-7c43-4aa6-9df3-a832402351da,Ssc Consolidation,0.9744,1.0,0.9145,1.0,42.7
+vendor_a,A-0098,place,c7c1a19e-23d5-4b7e-b490-9d86e6d756aa,Atlantic Pacific Logistics Bv Netherlands,0.9343,1.0,0.7811,1.0,109.5
+vendor_a,A-0099,place,4b0f20f4-d8c8-4a2f-986f-bc541b18ffd1,Pcs,0.9646,1.0,0.882,1.0,59.0
+vendor_a,A-0100,place,588049ef-af48-4b5e-ad8f-84312da52914,4AllBusiness Telecom,0.9869,1.0,0.9564,1.0,21.8
+vendor_a,A-0101,none,,,,,,,
+vendor_a,A-0102,place,71bff586-a2a3-423d-afee-8ce2cb4cd979,S. Post Transport B.v.,0.9174,0.875,0.933,1.0,33.5
+vendor_a,A-0103,place,568e6689-7d0b-45e5-9b47-6212447c32b9,Tailored Lab Solutions,0.9797,1.0,0.9324,1.0,33.8
+vendor_a,A-0104,place,86c34ea7-9a11-4eed-b052-d646da70a086,Secure Dynamic It Diensten,0.9458,1.0,0.8192,1.0,90.4
+vendor_a,A-0105,place,1e90faf1-1d37-4a02-ad3e-95d917663e80,Customs Support Rotterdam Safety - Stop & Go,0.983,1.0,0.9433,1.0,28.3
+vendor_a,A-0106,place,4028b2de-1f63-4b61-854a-0f1d53b6634a,Zeilmakerij Bax,0.8699,1.0,0.8998,0.5,50.1
+vendor_a,A-0107,place,1f85af90-caa1-4b1b-bb3d-cca6137309b8,Mrk Fresh Group,0.9858,1.0,0.9528,1.0,23.6
+vendor_a,A-0108,none,,,,,,,
+vendor_a,A-0109,place,af4bbfe5-b21c-45bf-b6b4-a5a26f665904,Mersen Benelux B.v.,0.8906,1.0,0.9685,0.5,15.7
+vendor_a,A-0110,place,322c10a7-e4f8-4d0a-b84c-b195f95be4ba,D.w.t. Transportbemiddeling En Transport,0.9064,0.9459,0.7782,1.0,110.9
+vendor_a,A-0111,none,,,,,,,
+vendor_a,A-0112,place,d5d951eb-5c2c-47fb-af21-695b6ad8b705,Hydrauliek Turenhout,0.9677,1.0,0.8923,1.0,53.8
+vendor_a,A-0113,none,,,,,,,
+vendor_a,A-0114,place,adbd883c-1d15-4e15-8995-579bcffb1b15,Parabolo,0.8283,1.0,0.761,0.5,119.5
+vendor_a,A-0115,place,22322449-a0ff-4b75-8916-759afa4279f5,Novadock,0.9869,1.0,0.9565,1.0,21.8
+vendor_a,A-0116,place,eceee984-c728-41e3-9a4d-c4928dde82b1,Civiel Flexuit,0.9507,1.0,0.8356,1.0,82.2
+vendor_a,A-0117,place,87adb056-9e55-4a95-b63f-2c3809f510fd,Sti Services Bv,0.9865,1.0,0.9549,1.0,22.5
+vendor_a,A-0118,none,,,,,,,
+vendor_a,A-0119,place,bc64e93e-5c5e-4819-b158-0d3049d20224,Pentrade Fmcg Distribution,0.9762,1.0,0.9207,1.0,39.6
+vendor_a,A-0120,place,de445a84-362d-4960-bed8-c7b1a94f785c,Tankstorage Beheer Spanje B.v.,0.9761,1.0,0.9204,1.0,39.8
+vendor_a,A-0121,place,0ced39f3-afbb-401a-a175-adb6cbd928f2,FashionStore4You,0.9907,1.0,0.969,1.0,15.5
+vendor_a,A-0122,place,1e326801-abad-491b-92a1-1158df6f515e,SGS Environmental Analytics,0.8799,1.0,0.9331,0.5,33.4
+vendor_a,A-0123,place,be4b616e-bde8-4d96-9c8c-9dcc53fc9524,Oh Me Lieve Augusteijn Workshops,0.8781,0.9375,0.6979,1.0,151.0
+vendor_a,A-0124,place,5b837c77-e9d7-443b-b38b-903603d4a483,Reefer Sales Europe,0.9474,1.0,0.8246,1.0,87.7
+vendor_a,A-0125,place,307c9831-dcef-466a-be60-8e50b22cc111,Wdv Bedrijfskleding,0.9814,1.0,0.9379,1.0,31.1
+vendor_a,A-0126,place,279f7c4b-ecda-40d0-96af-f3f0652c0e0a,Flex Project Support Bv,0.9877,1.0,0.9591,1.0,20.4
+vendor_a,A-0127,place,520359e8-0fa3-4bc7-a64e-65ac8db97f42,Togetthere Forwarding And Shipping,0.9568,1.0,0.856,1.0,72.0
+vendor_a,A-0128,place,21e87104-4ea3-4c22-b811-1d788c4bbe4e,Wärtsilä Netherlands BV,0.9631,1.0,0.8768,1.0,61.6
+vendor_a,A-0129,place,3ca30747-23ba-46fb-92be-d52196b788fc,Hoefnagel Sportprijzen,0.9828,1.0,0.9427,1.0,28.7
+vendor_a,A-0130,place,4ce1a083-2d83-4d17-8333-1f3c99939249,Jk Keyboards,0.9736,1.0,0.9118,1.0,44.1
+vendor_a,A-0131,place,6f6a7058-b45e-4fdc-9c9e-2f5cf6fa28f9,Vondelingenplaat,0.967,1.0,0.8899,1.0,55.1
+vendor_a,A-0132,none,,,,,,,
+vendor_a,A-0133,none,,,,,,,
+vendor_a,A-0134,place,0c1bb5e9-2879-4a46-8d23-02c6b28f13ac,Rometal B.v.,0.8806,1.0,0.602,1.0,199.0
+vendor_a,A-0135,place,02f6afd4-025f-4dcd-a681-ae48f7280d4e,Mourik Services BV,0.9925,1.0,0.975,1.0,12.5
+vendor_a,A-0136,place,db07e9af-31b0-47ef-ae98-a43efb697594,Tunderman Group,0.9002,1.0,0.6672,1.0,166.4
+vendor_a,A-0137,none,,,,,,,
+vendor_a,A-0138,place,2e14f737-c27b-40f9-86a9-ad73c57d2d64,Van Der Kaa Int. Transportbedrijf,0.9458,1.0,0.8195,1.0,90.3
+vendor_a,A-0139,place,c2cafd57-864a-43cb-887a-815a14e1a715,Trademark Leasing & Trading B.v.,0.9914,1.0,0.9712,1.0,14.4
+vendor_a,A-0140,place,5be76895-ccca-4e3d-9fc9-23741f6e5e2b,Saipem 7000,0.9851,1.0,0.9504,1.0,24.8
+vendor_a,A-0141,place,c6d3aa6a-4d5d-41e9-8ae7-d92efb6e6856,Allround Koeriers Bv,0.9059,0.85,0.9362,1.0,31.9
+vendor_a,A-0142,place,36a85cf2-1f77-4e29-85e3-4487fe255750,Hellmann Worldwide Logistics Deutschland,0.992,1.0,0.9732,1.0,13.4
+vendor_a,A-0143,place,8c1c1183-f666-4882-966e-e722714bc623,SGS Nederland,0.8932,1.0,0.9775,0.5,11.3
+vendor_a,A-0144,place,5ed7ce80-87d6-4843-95c5-8ba5abed290e,P2s B.v.,0.9885,1.0,0.9616,1.0,19.2
+vendor_a,A-0145,place,641532e9-10bd-4a4b-a038-f56179cf7aae,Tuppens,0.9712,1.0,0.904,1.0,48.0
+vendor_a,A-0146,place,686e651d-59bf-4b38-a947-4e2fe431d009,Alba Components,0.8873,0.8667,0.8467,1.0,76.6
+vendor_a,A-0147,none,,,,,,,
+vendor_a,A-0148,place,86b35ca5-28b9-4a3b-bc54-b8a74356e4fd,Urban Reef,0.9906,1.0,0.9687,1.0,15.6
+vendor_a,A-0149,place,d2c5cf30-9780-4591-a5d5-592a6f3b0270,ExxonMobil Nederland,0.985,1.0,0.9499,1.0,25.1
+vendor_a,A-0150,none,,,,,,,
+vendor_a,A-0151,none,,,,,,,
+vendor_a,A-0152,place,f181b7ea-af65-4d34-95fd-6ad4067f3cf1,Organik Kimya Netherlands BV,0.9735,1.0,0.9116,1.0,44.2
+vendor_a,A-0153,place,2add6d47-56d4-4e02-8a1b-aaf97511896c,Marine Care,0.9728,1.0,0.9092,1.0,45.4
+vendor_a,A-0154,none,,,,,,,
+vendor_a,A-0155,place,4e6a690e-8f17-4449-9d13-b06fa7b7a83b,Coolers Rotterdam B.v.,0.8823,1.0,0.6078,1.0,196.1
+vendor_a,A-0156,place,2597f70e-5a30-4727-bc4b-b1cd53ce907e,Handelsmaatschappij Holland Delta B.v.,0.9891,1.0,0.9638,1.0,18.1
+vendor_a,A-0157,none,,,,,,,
+vendor_a,A-0158,none,,,,,,,
+vendor_a,A-0159,none,,,,,,,
+vendor_a,A-0160,place,e135d09c-dfeb-4261-bf7d-4b50d45400a6,Tendenz,0.9925,1.0,0.9752,1.0,12.4
+vendor_a,A-0161,none,,,,,,,
+vendor_a,A-0162,place,49e5b154-cd2f-4f11-92c5-0503dcaf0fae,Vopak Terminal Vlaardingen,0.9877,1.0,0.9591,1.0,20.4
+vendor_a,A-0163,place,b29a42c0-6acb-436e-9295-003393fb24e4,Medihealthgroup Pernis,0.7965,1.0,0.655,0.5,172.5
+vendor_a,A-0164,place,db902f80-de63-47d6-bd99-d549183b5a4f,BP Pernis,0.9456,1.0,0.8186,1.0,90.7
+vendor_a,A-0165,place,9e5b95fe-bbfb-4ff9-9061-781b53e645df,Forteck,0.8485,0.7143,0.9713,1.0,14.3
+vendor_a,A-0166,place,bdd984a3-80ad-4e96-bda2-fa72df34ad38,Optimaal Computers,0.8967,1.0,0.6558,1.0,172.1
+vendor_a,A-0167,place,0ff9b1d1-6460-4d13-9b3b-94bae6f71e7d,Nofagroup Nofalab,0.8894,1.0,0.9647,0.5,17.6
+vendor_a,A-0168,place,9ff76b5f-e7bd-4116-a881-432f546d157f,International transport line,0.9747,1.0,0.9158,1.0,42.1
+vendor_a,A-0169,place,36fb1a9b-9cd1-41c2-91de-25798bcc7160,Touch & Go,0.9528,1.0,0.8428,1.0,78.6
+vendor_a,A-0170,place,59b06281-1fa7-4447-9d87-49ec12ca5bfc,Dnz Transport & Koeriersdiensten Bv,0.976,1.0,0.9199,1.0,40.1
+vendor_a,A-0171,place,98c6b525-4c16-4294-9a31-055f99c6128c,C.k. Agencies B.v.,0.9863,1.0,0.9543,1.0,22.9
+vendor_a,A-0172,place,ad755a12-0d98-4171-958d-8f632b2a9789,Vinod Veggify,0.9584,1.0,0.8615,1.0,69.3
+vendor_a,A-0173,place,e55f333a-6c93-4253-bf80-01e298ff3a02,Westdijk Stevedoring,0.9101,0.9,0.8671,1.0,66.4
+vendor_a,A-0174,place,aad4c468-aece-4f22-9fd5-9ce7a203af9f,Metaal Recycling De Visser,0.9669,1.0,0.8898,1.0,55.1
+vendor_a,A-0175,place,7f1b8df4-20d3-426d-9b87-0021c2f4ec30,Unifol Logistics,0.9207,1.0,0.7358,1.0,132.1
+vendor_a,A-0176,none,,,,,,,
+vendor_a,A-0177,place,1804d9ef-1272-4493-a275-5bdab4504de1,Euro Piping B.v.,0.9813,1.0,0.9375,1.0,31.2
+vendor_a,A-0178,place,8f6b8921-8c08-42ba-8c55-9798f1e4bc6f,Amroges Group B.V,0.865,1.0,0.8833,0.5,58.3
+vendor_a,A-0179,place,3ee8fdc6-be1f-4a53-943d-20f6cdc5c448,Stainless & Steel B.v.,0.8977,1.0,0.6591,1.0,170.4
+vendor_a,A-0180,place,138d9a77-53c7-424c-903b-c5a6107d78b2,Cerexagri Werk,0.9685,1.0,0.8948,1.0,52.6
+vendor_a,A-0181,place,3c9516ab-d357-4631-8e56-457035ad38a2,Pro6com B.v.,0.9832,1.0,0.944,1.0,28.0
+vendor_a,A-0182,none,,,,,,,
+vendor_a,A-0183,place,11453787-f338-4d7a-83b5-ce001b7c2a93,Blue Ocean Brokers BV,0.9506,1.0,0.8353,1.0,82.4
+vendor_a,A-0184,place,e479dd4b-a983-4422-8dfb-6f4365d7a462,Cargo Terminal Gadering,0.9797,1.0,0.9325,1.0,33.8
+vendor_a,A-0185,place,6ece1c8a-696b-40b9-a202-b33a57047b5f,Caravanstalling Valckesteijn,0.9826,1.0,0.942,1.0,29.0
+vendor_a,A-0186,place,8663698a-6413-404c-803b-7a42bc11b597,ExxonMobil Chemical,0.9343,0.8947,0.9563,1.0,21.8
+vendor_a,A-0187,place,62a53981-a3c0-4877-a77a-2e0ddd67fbd0,Koole Tankstorage Pernis BV,0.943,1.0,0.8101,1.0,94.9
+vendor_a,A-0188,none,,,,,,,
+vendor_a,A-0189,place,17998edf-16f8-489a-a9ba-d21a77575b96,Vladex B.V.,0.9624,1.0,0.8745,1.0,62.7
+vendor_a,A-0190,none,,,,,,,
+vendor_a,A-0191,none,,,,,,,
+vendor_a,A-0192,place,56f09e18-a7b9-4d5a-b305-ef3cdbc03707,Rte Logistics Bv,0.9588,1.0,0.8627,1.0,68.7
+vendor_a,A-0193,place,ce0ce480-add6-46e0-9dcd-fdf543430832,Progeco,0.8898,1.0,0.9659,0.5,17.0
+vendor_a,A-0194,place,73bb2dbb-6d19-4154-a717-a4aeefbf6dc5,Rotork B.V.,0.8232,0.6667,0.9662,1.0,16.9
+vendor_a,A-0195,place,6fab4cbb-7204-4ec3-905e-43db75460501,Vodafone Nederland,0.96,1.0,0.8666,1.0,66.7
+vendor_a,A-0196,none,,,,,,,
+vendor_a,A-0197,place,362e981c-ce4d-48ba-817c-919b55d6b6b6,Kroonbrau Bv,0.8806,1.0,0.6021,1.0,199.0
+vendor_a,A-0198,place,d51c82f1-0b5c-47ba-aaf1-6dda41500e6d,In4u2 B.v.,0.9545,1.0,0.8483,1.0,75.8
+vendor_a,A-0199,place,bc660794-cb5e-480f-b480-bdef4952bff8,Renewi Locatie Vlaardingen,0.8873,1.0,0.9578,0.5,21.1
+vendor_a,A-0200,place,1422b81b-5b2b-4490-a8a0-5f21af08ada9,Kombirail Europe Bv,0.9809,1.0,0.9365,1.0,31.8
+vendor_a,A-0201,none,,,,,,,
+vendor_a,A-0202,place,40a0cb4f-3608-4f26-ac57-4f70a57847b7,Huyser Draadweerstanden,0.984,1.0,0.9465,1.0,26.7
+vendor_a,A-0203,place,1914fdab-36ce-41ed-b4e7-699d091f9b72,Gts Industrial,0.9911,1.0,0.9704,1.0,14.8
+vendor_a,A-0204,place,13bf87a1-8347-43cc-90d2-cb54c3af4907,Karl Gross International,0.933,0.9167,0.9157,1.0,42.2
+vendor_a,A-0205,place,3cccce56-361e-438e-b017-8032007c1ef5,RBT Rotterdam Bulk Terminal,0.9493,1.0,0.8309,1.0,84.5
+vendor_a,A-0206,place,ca41bfab-c988-45ce-aa93-d0bdecf9268a,Mt Cobaltwater,0.8796,0.8571,0.8368,1.0,81.6
+vendor_a,A-0207,place,55e27c8f-45e9-4e80-ae73-c2727f435cb2,Centrum Benelux B.v,0.9809,1.0,0.9363,1.0,31.9
+vendor_a,A-0208,none,,,,,,,
+vendor_a,A-0209,place,cc933a3b-f61c-4536-b308-4b8cdbe37fa2,Nam Magazijn Pu West,0.9632,1.0,0.8774,1.0,61.3
+vendor_a,A-0210,place,995faa67-c2eb-4a52-8e50-70b286eb3303,Combi Terminal Twente Rotterdam,0.991,1.0,0.97,1.0,15.0
+vendor_a,A-0211,place,c6c4eaa3-b335-4a60-bedf-cbbd370cb61c,Skan-staal,0.9539,1.0,0.8464,1.0,76.8
+vendor_a,A-0212,place,5176225b-82ab-4a77-a384-df96a02d6bde,Mega Containers,0.8573,1.0,0.8577,0.5,71.1
+vendor_a,A-0213,none,,,,,,,
+vendor_a,A-0214,none,,,,,,,
+vendor_a,A-0215,place,d82cb2f1-17a3-45f2-9ed5-31154fc1eeb7,Logwise Transport BV,0.9477,1.0,0.8255,1.0,87.2
+vendor_a,A-0216,place,f6104b73-84b4-42c0-8fe5-83ce7a36e4c8,Broekman Distriport,0.9734,1.0,0.9112,1.0,44.4
+vendor_a,A-0217,place,5ec7025d-8da3-474b-9ddb-0fa5b0828d07,De Mokken Printshop,0.9826,1.0,0.942,1.0,29.0
+vendor_a,A-0218,place,fa0260a4-5f81-43c6-865e-a25fd4929328,Brand Energy Service B. V.,0.9772,1.0,0.9241,1.0,37.9
+vendor_a,A-0219,none,,,,,,,
+vendor_a,A-0220,place,62062865-9fb1-4049-8563-1e04efbc3877,Hardlevel Energias Renovaveis L.d.a,0.954,1.0,0.8466,1.0,76.7
+vendor_a,A-0221,place,9bbf43b6-3d4a-42c7-9cf3-916caf126172,Tank Services Pernis B.v.,0.9861,1.0,0.9535,1.0,23.2
+vendor_a,A-0222,place,9bf14489-fa13-4702-9a03-839dff64114b,Muehlhan  - staalconservering steigerbouw rope access,0.9527,1.0,0.8422,1.0,78.9
+vendor_a,A-0223,place,11f90d5d-d2cf-4f34-989a-855200ea950e,AVR,0.978,1.0,0.9267,1.0,36.7
+vendor_a,A-0224,place,e6127465-a69c-401a-a443-fea0694785e6,Combined Barge Operators C.b.o. B.v.,0.8872,1.0,0.9573,0.5,21.4
+vendor_a,A-0225,place,b52cba67-8a76-4285-bc67-31aa9c29e1ef,Romers Transport,0.9807,1.0,0.9357,1.0,32.2
+vendor_a,A-0226,place,a826bf65-edc7-4c0d-b5af-05389d2f2c54,Be-led,0.9814,1.0,0.9381,1.0,30.9
+vendor_a,A-0227,place,1d65298e-1433-47df-adbc-98562c5bc578,Combidex Tools B.v.,0.9292,1.0,0.764,1.0,118.0
+vendor_a,A-0228,place,62212894-4f9a-491a-b5a5-2200a5b0b9a9,Kabelbeschermbuis,0.8562,1.0,0.8541,0.5,73.0
+vendor_a,A-0229,none,,,,,,,
+vendor_a,A-0230,place,97fa467c-79d7-4902-bf2d-223c3c774797,Exxon Mobil Jetty 2,0.8843,1.0,0.9477,0.5,26.2
+vendor_a,A-0231,place,57345b1b-58ee-4586-b41c-e63d115ea900,Arkema B.V.,0.9737,1.0,0.9122,1.0,43.9
+vendor_a,A-0232,place,f0af7470-3c8f-41ce-a365-37cc87d66c58,Ctg Logistics Bv,0.9716,1.0,0.9052,1.0,47.4
+vendor_a,A-0233,place,0d3964dc-1a34-484f-bef9-c2cde2f749d2,Hooymeijer,0.9636,1.0,0.8787,1.0,60.6
+vendor_a,A-0234,none,,,,,,,
+vendor_a,A-0235,place,9e025b73-ce29-4f8c-8707-e71ffa9d4192,Fuelsaver4diesel,0.9402,1.0,0.8006,1.0,99.7
+vendor_a,A-0236,place,8b861c2b-b2d0-4cdd-b708-82e9af3a78e7,Deverzendservice,0.97,1.0,0.9001,1.0,49.9
+vendor_a,A-0237,place,37968507-8276-4b1b-a87a-af9c5d368864,Trapeze Software Nederland B.v.,0.9798,1.0,0.9326,1.0,33.7
+vendor_a,A-0238,place,88057648-0ea7-4391-811b-088fd93a854b,RBC,0.9616,1.0,0.8719,1.0,64.0
+vendor_a,A-0239,place,ee3cf870-972f-4fc2-8932-b20157d1210e,Mega Transport B.v.,0.9824,1.0,0.9415,1.0,29.3
+vendor_a,A-0240,place,844570a6-97c6-4bf5-b4e8-4dbcfabe79ad,MTC Group,0.9645,1.0,0.8817,1.0,59.2
+vendor_a,A-0241,place,971ad569-afb6-40cd-9b31-26f0baa0e6b4,Sikkens Zuid-Holland,0.9816,1.0,0.9388,1.0,30.6
+vendor_b,B-0001,place,8e8e6553-fc92-461a-bba7-2d1f0d8c5264,Exceptioneel Transport Europa,0.993,1.0,0.9767,1.0,11.6
+vendor_b,B-0002,place,51fee8c6-78e2-4ad2-932d-dde623bb7b69,Alpha Bunker-service,0.9879,1.0,0.9597,1.0,20.2
+vendor_b,B-0003,place,65c95b38-e143-4fa0-9dcc-3f9d570620b3,Donna Food,0.9934,1.0,0.9778,1.0,11.1
+vendor_b,B-0004,place,4ce1a083-2d83-4d17-8333-1f3c99939249,Jk Keyboards,0.9775,1.0,0.925,1.0,37.5
+vendor_b,B-0005,place,e741149a-c228-4a2b-8c54-a459a0d49b14,Mgc Specialty Chemicals Netherlands B.v.,0.991,1.0,0.9699,1.0,15.1
+vendor_b,B-0006,none,,,,,,,
+vendor_b,B-0007,place,9bbf43b6-3d4a-42c7-9cf3-916caf126172,Tank Services Pernis B.v.,0.946,1.0,0.8199,1.0,90.0
+vendor_b,B-0008,place,d51c82f1-0b5c-47ba-aaf1-6dda41500e6d,In4u2 B.v.,0.9751,1.0,0.9171,1.0,41.4
+vendor_b,B-0009,place,dd5a3cdb-03ca-4f06-9963-4124e2707f5f,Serre Royal Bv,0.9005,1.0,0.6683,1.0,165.9
+vendor_b,B-0010,place,ddc7713b-5c85-4c20-a653-33122d6c1577,Pyro One B.v.,0.9481,1.0,0.8269,1.0,86.6
+vendor_b,B-0011,place,adbd883c-1d15-4e15-8995-579bcffb1b15,Parabolo,0.9912,1.0,0.9706,1.0,14.7
+vendor_b,B-0012,place,c1c84a85-4478-4423-87c6-510ebed58cbb,Gle Maritime,0.9657,1.0,0.8856,1.0,57.2
+vendor_b,B-0013,place,9e025b73-ce29-4f8c-8707-e71ffa9d4192,Fuelsaver4diesel,0.9835,1.0,0.945,1.0,27.5
+vendor_b,B-0014,place,a826bf65-edc7-4c0d-b5af-05389d2f2c54,Be-led,0.8216,0.6667,0.9609,1.0,19.6
+vendor_b,B-0015,place,4e6a690e-8f17-4449-9d13-b06fa7b7a83b,Coolers Rotterdam B.v.,0.9688,1.0,0.8959,1.0,52.0
+vendor_b,B-0016,place,de445a84-362d-4960-bed8-c7b1a94f785c,Tankstorage Beheer Spanje B.v.,0.9876,1.0,0.9588,1.0,20.6
+vendor_b,B-0017,none,,,,,,,
+vendor_b,B-0018,place,49e5b154-cd2f-4f11-92c5-0503dcaf0fae,Vopak Terminal Vlaardingen,0.9746,1.0,0.9154,1.0,42.3
+vendor_b,B-0019,place,e7103e8b-d8cf-4d4f-872a-575afbd7464f,Polski warsztat vlaardingen msv  garage,0.9739,1.0,0.913,1.0,43.5
+vendor_b,B-0020,place,dad0cfd2-681a-4bd6-8dc6-32a243f62f97,Pinoybalikbayanbox,0.9857,1.0,0.9525,1.0,23.8
+vendor_b,B-0021,none,,,,,,,
+vendor_b,B-0022,place,c003d08c-3769-4f4f-a9e1-51380cfd1541,Almatis BV,0.9919,1.0,0.9731,1.0,13.5
+vendor_b,B-0023,place,a6d47e82-b03c-425c-b4b9-b525456c56eb,LBC Rotterdam B.V.,0.9509,1.0,0.8362,1.0,81.9
+vendor_b,B-0024,place,aa183789-931a-43f7-b88e-3d6c99ba2916,De Probleemoplosser,0.9443,1.0,0.8144,1.0,92.8
+vendor_b,B-0025,place,70b978ca-7084-4e25-a20e-464f976fdaa7,Huntsman Holland B.V.,0.9562,1.0,0.8542,1.0,72.9
+vendor_b,B-0026,place,323de666-cd41-45b0-a867-0323459515f4,Lifetime Logistics,0.9761,1.0,0.9202,1.0,39.9
+vendor_b,B-0027,place,6155fd0e-cb37-492c-98e7-9fe7ed519f6e,Dräger Marine & Offshore,0.8784,1.0,0.928,0.5,36.0
+vendor_b,B-0028,place,572355bf-be0a-4fac-8703-cab7bd88ec4e,Diamond Flower Information (nl),0.967,1.0,0.8899,1.0,55.0
+vendor_b,B-0029,none,,,,,,,
+vendor_b,B-0030,place,db07e9af-31b0-47ef-ae98-a43efb697594,Tunderman Group,0.9915,1.0,0.9717,1.0,14.1
+vendor_b,B-0031,place,641532e9-10bd-4a4b-a038-f56179cf7aae,Tuppens,0.9834,1.0,0.9447,1.0,27.6
+vendor_b,B-0032,place,8152581b-55be-498a-a1f7-2ac02ec48a92,Barista Technology Bv,0.9172,0.8889,0.9093,1.0,45.3
+vendor_b,B-0033,place,4028b2de-1f63-4b61-854a-0f1d53b6634a,Zeilmakerij Bax,0.8911,1.0,0.9703,0.5,14.8
+vendor_b,B-0034,place,9ff76b5f-e7bd-4116-a881-432f546d157f,International transport line,0.9565,0.9286,0.974,1.0,13.0
+vendor_b,B-0035,place,e0a86f82-fa2f-4789-b87d-b71e3cd70eb2,Clg Consolidation & Logistics B.v.,0.9748,0.9643,0.9757,1.0,12.2
+vendor_b,B-0036,place,c6d3aa6a-4d5d-41e9-8ae7-d92efb6e6856,Allround Koeriers Bv,0.9918,1.0,0.9726,1.0,13.7
+vendor_b,B-0037,place,43dd0587-e621-4491-b1f3-4039fceb7fe5,A & M Recycling,0.9869,1.0,0.9563,1.0,21.8
+vendor_b,B-0038,place,8f6b8921-8c08-42ba-8c55-9798f1e4bc6f,Amroges Group B.V,0.9149,1.0,0.7165,1.0,141.8
+vendor_b,B-0039,none,,,,,,,
+vendor_b,B-0040,place,b31978ff-7b73-4b88-a760-2cd5c079727d,ExxonMobil Contractor Gate,0.9898,1.0,0.9662,1.0,16.9
+vendor_b,B-0041,place,0c1bb5e9-2879-4a46-8d23-02c6b28f13ac,Rometal B.v.,0.981,1.0,0.9368,1.0,31.6
+vendor_b,B-0042,none,,,,,,,
+vendor_b,B-0043,place,cd5d61a6-06ea-4fed-a8c8-2180ca053c94,E-reon B.v.,0.955,1.0,0.8501,1.0,74.9
+vendor_b,B-0044,none,,,,,,,
+vendor_b,B-0045,place,e6874ec6-b0b6-4702-97fc-986f3edc9594,Onderhoudsbedrijf R Van Der Voorde,0.9869,1.0,0.9563,1.0,21.9
+vendor_b,B-0046,place,392471bd-6cd3-4713-9b85-a6d353ecee8e,Majrada - Noen Seafood,0.989,1.0,0.9634,1.0,18.3
+vendor_b,B-0047,place,a30fede2-90d2-469e-8483-3626f0edcf61,Rbm Engineering Services,0.9465,1.0,0.8216,1.0,89.2
+vendor_b,B-0048,none,,,,,,,
+vendor_b,B-0049,place,995faa67-c2eb-4a52-8e50-70b286eb3303,Combi Terminal Twente Rotterdam,0.9911,1.0,0.9704,1.0,14.8
+vendor_b,B-0050,place,98c6b525-4c16-4294-9a31-055f99c6128c,C.k. Agencies B.v.,0.9876,1.0,0.9586,1.0,20.7
+vendor_b,B-0051,place,85605a63-02bd-40df-8868-304cf4910ddd,Waalhaven Botlek Terminal,0.9898,1.0,0.966,1.0,17.0
+vendor_b,B-0052,place,1d65298e-1433-47df-adbc-98562c5bc578,Combidex Tools B.v.,0.9217,0.8571,0.9771,1.0,11.4
+vendor_b,B-0053,place,4b0f20f4-d8c8-4a2f-986f-bc541b18ffd1,Pcs,0.9643,1.0,0.881,1.0,59.5
+vendor_b,B-0054,none,,,,,,,
+vendor_b,B-0055,none,,,,,,,
+vendor_b,B-0056,place,86c34ea7-9a11-4eed-b052-d646da70a086,Secure Dynamic It Diensten,0.9866,1.0,0.9554,1.0,22.3
+vendor_b,B-0057,place,9bae5264-2d2e-44d9-a52b-5855e61e743b,Dakalux (showroom),0.9314,1.0,0.7713,1.0,114.4
+vendor_b,B-0058,place,971ad569-afb6-40cd-9b31-26f0baa0e6b4,Sikkens Zuid-Holland,0.9635,1.0,0.8783,1.0,60.8
+vendor_b,B-0059,none,,,,,,,
+vendor_b,B-0060,place,73bb2dbb-6d19-4154-a717-a4aeefbf6dc5,Rotork B.V.,0.9862,1.0,0.9539,1.0,23.0
+vendor_b,B-0061,place,abab6371-141f-4bef-a561-4f4662bb0232,Lucerra,0.7838,1.0,0.6126,0.5,193.7
+vendor_b,B-0062,place,8b861c2b-b2d0-4cdd-b708-82e9af3a78e7,Deverzendservice,0.9874,1.0,0.958,1.0,21.0
+vendor_b,B-0063,place,b5bbef97-c7a3-4f7a-9562-dca15c6e5596,Burando Customs Services,0.933,0.9167,0.9156,1.0,42.2
+vendor_b,B-0064,place,d1b84e7a-9b8b-4561-88cc-894c1766e491,Ramlab,0.9602,1.0,0.8672,1.0,66.4
+vendor_b,B-0065,place,d2c5cf30-9780-4591-a5d5-592a6f3b0270,ExxonMobil Nederland,0.9831,1.0,0.9437,1.0,28.2
+vendor_b,B-0066,place,508dd6ab-6b67-4a3e-bac0-2d39e4efaaaf,Maasstad Sealings Bv,0.9715,1.0,0.9049,1.0,47.5
+vendor_b,B-0067,place,741d1dfb-74dd-4504-80a8-f5bcf57cad3e,De Staalbroeders,0.9882,1.0,0.9608,1.0,19.6
+vendor_b,B-0068,place,3563f49f-7be5-4db5-9f34-6475721a394f,Route7 Transport,0.9667,1.0,0.8891,1.0,55.5
+vendor_b,B-0069,place,f161ab31-76d3-4015-a7e8-6593b514c9ed,Van De Graaf Metaal,0.9866,1.0,0.9554,1.0,22.3
+vendor_b,B-0070,place,62a53981-a3c0-4877-a77a-2e0ddd67fbd0,Koole Tankstorage Pernis BV,0.9934,1.0,0.9779,1.0,11.0
+vendor_b,B-0071,place,2e14f737-c27b-40f9-86a9-ad73c57d2d64,Van Der Kaa Int. Transportbedrijf,0.9906,1.0,0.9686,1.0,15.7
+vendor_b,B-0072,place,5ab0e30d-e179-4f5d-9378-02171f2989a3,Jareno Kunststof Teakdekken,0.9873,1.0,0.9578,1.0,21.1
+vendor_b,B-0073,place,5b837c77-e9d7-443b-b38b-903603d4a483,Reefer Sales Europe,0.9895,1.0,0.9651,1.0,17.5
+vendor_b,B-0074,none,,,,,,,
+vendor_b,B-0075,none,,,,,,,
+vendor_b,B-0076,place,908dd6f1-c4d7-4ad1-b6f1-e37cd50f99cf,Boston Petroleum Holdings B.v.,0.9361,1.0,0.7869,1.0,106.6
+vendor_b,B-0077,place,d78c6b6d-5560-462e-b706-e9fe13b0f822,VLS-Group Pernis BV,0.951,1.0,0.8367,1.0,81.7
+vendor_b,B-0078,place,af4bbfe5-b21c-45bf-b6b4-a5a26f665904,Mersen Benelux B.v.,0.9532,1.0,0.844,1.0,78.0
+vendor_b,B-0079,place,a58998a4-9650-434c-8ef0-adcffb92336f,Cultieflex,0.8778,1.0,0.9259,0.5,37.0
+vendor_b,B-0080,place,ec7ec221-749f-483a-b016-dede45418721,Gevelrenovatie En Onderhoud Rijnmond,0.9361,0.9444,0.8798,1.0,60.1
+vendor_b,B-0081,place,fb798c6f-a607-47e4-89f8-28f1623b9f11,Lab Medical Logistics B.v.,0.9886,1.0,0.9619,1.0,19.0
+vendor_b,B-0082,place,e488d769-a524-4d36-8cd9-64f30d59d03f,Asphalt Production Rotterdam Rijnmond Bv,0.9928,1.0,0.9758,1.0,12.1
+vendor_b,B-0083,place,588049ef-af48-4b5e-ad8f-84312da52914,4AllBusiness Telecom,0.9914,1.0,0.9714,1.0,14.3
+vendor_b,B-0084,place,a91e3b2d-c28e-4d40-abf0-b2818dfd6a76,Ghs Fluid Power Bv,0.9827,1.0,0.9423,1.0,28.9
+vendor_b,B-0085,none,,,,,,,
+vendor_b,B-0086,place,3ee8fdc6-be1f-4a53-943d-20f6cdc5c448,Stainless & Steel B.v.,0.8868,1.0,0.956,0.5,22.0
+vendor_b,B-0087,place,7f1b8df4-20d3-426d-9b87-0021c2f4ec30,Unifol Logistics,0.9608,1.0,0.8692,1.0,65.4
+vendor_b,B-0088,place,b52cba67-8a76-4285-bc67-31aa9c29e1ef,Romers Transport,0.9523,1.0,0.841,1.0,79.5
+vendor_b,B-0089,place,2d5a285e-05a7-4b92-9605-85bd0ff145c6,Linde Gas,0.9818,1.0,0.9395,1.0,30.3
+vendor_b,B-0090,place,f6104b73-84b4-42c0-8fe5-83ce7a36e4c8,Broekman Distriport,0.9846,1.0,0.9487,1.0,25.6
+vendor_b,B-0091,place,bdd984a3-80ad-4e96-bda2-fa72df34ad38,Optimaal Computers,0.9893,1.0,0.9642,1.0,17.9
+vendor_b,B-0092,place,9b6b659c-fe9b-43b1-a870-aadec3d9d319,Roterdam Port,0.9881,1.0,0.9604,1.0,19.8
+vendor_b,B-0093,place,23755f5d-f9eb-426f-9d3e-a16d4bda9648,Groothandel Goed & Goedkoop (g.g. & G.),0.8726,1.0,0.9088,0.5,45.6
+vendor_b,B-0094,place,e9633f10-9fbf-41ab-947a-bdac7a12dd68,"Emerald Kalama Chemical, B.V.",0.8792,1.0,0.9307,0.5,34.7
+vendor_b,B-0095,place,fa0260a4-5f81-43c6-865e-a25fd4929328,Brand Energy Service B. V.,0.9764,1.0,0.9212,1.0,39.4
+vendor_b,B-0096,place,f0af7470-3c8f-41ce-a365-37cc87d66c58,Ctg Logistics Bv,0.8855,0.8125,0.9309,1.0,34.6
+vendor_b,B-0097,place,3204b604-4509-42d3-a511-81df6699722f,Bytecontrol,0.993,1.0,0.9767,1.0,11.6
+vendor_b,B-0098,place,bc64e93e-5c5e-4819-b158-0d3049d20224,Pentrade Fmcg Distribution,0.9838,1.0,0.9461,1.0,26.9
+vendor_b,B-0099,place,e1ba184f-524d-438f-90a1-62c5a6c6209b,Service Terminal Eemhaven,0.9931,1.0,0.9772,1.0,11.4
+vendor_b,B-0100,place,70522786-ebf0-45bd-bbb2-99ccbbdf0308,Ecodor,0.9868,1.0,0.956,1.0,22.0
+vendor_b,B-0101,place,3dc23bd7-25e2-41e5-aa86-51573445152a,De Rijke Transport B.V.,0.9839,1.0,0.9462,1.0,26.9
+vendor_b,B-0102,place,1e326801-abad-491b-92a1-1158df6f515e,SGS Environmental Analytics,0.9923,1.0,0.9742,1.0,12.9
+vendor_b,B-0103,none,,,,,,,
+vendor_b,B-0104,none,,,,,,,
+vendor_b,B-0105,place,9f8dc84c-e695-4d92-9391-9813378d5187,Pcnbv.nl,0.8806,1.0,0.6021,1.0,199.0
+vendor_b,B-0106,none,,,,,,,
+vendor_b,B-0107,place,f5489a18-6e8d-4342-8800-618f1c2776c5,G.b.i. Transport,0.9848,1.0,0.9493,1.0,25.4
+vendor_b,B-0108,place,362e981c-ce4d-48ba-817c-919b55d6b6b6,Kroonbrau Bv,0.8874,1.0,0.9579,0.5,21.0
+vendor_b,B-0109,place,eceee984-c728-41e3-9a4d-c4928dde82b1,Civiel Flexuit,0.9928,1.0,0.9761,1.0,12.0
+vendor_b,B-0110,place,83c8888a-5913-459d-88af-3d0d2a993169,Ats Trading - Rijplaten,0.9887,1.0,0.9623,1.0,18.8
+vendor_b,B-0111,none,,,,,,,
+vendor_b,B-0112,place,459f1e93-3499-4a26-8910-b4d8803f372d,Cargo Bridge,0.9913,1.0,0.971,1.0,14.5
+vendor_b,B-0113,place,e6127465-a69c-401a-a443-fea0694785e6,Combined Barge Operators C.b.o. B.v.,0.936,1.0,0.7868,1.0,106.6
+vendor_b,B-0114,place,687671f7-56f3-4f0c-97d1-79ef6468fdce,He-logistics Bv Transport And Logistics,0.9847,1.0,0.9489,1.0,25.5
+vendor_b,B-0115,place,e13676da-28fd-458f-bfa6-ed42fa1d5989,Van Vliet Autos,0.9714,1.0,0.9048,1.0,47.6
+vendor_b,B-0116,place,04a60d5a-aa10-4534-8e5b-7a7218fff0a4,Maverick Valves Manufact. B.v.,0.8556,1.0,0.8518,0.5,74.1
+vendor_b,B-0117,none,,,,,,,
+vendor_b,B-0118,place,581df6e4-9d97-421e-b2f0-2750d0978859,CARU Containers Nederland,0.9534,0.92,0.978,1.0,11.0
+vendor_b,B-0119,none,,,,,,,
+vendor_b,B-0120,none,,,,,,,
+vendor_b,B-0121,place,201970c5-f560-4f32-9498-a3b0a9dd3ce9,D & R Staal,0.9462,1.0,0.8207,1.0,89.7
+vendor_b,B-0122,place,0ced39f3-afbb-401a-a175-adb6cbd928f2,FashionStore4You,0.9605,1.0,0.8684,1.0,65.8
+vendor_b,B-0123,place,97ce551c-5f83-4f88-ab70-db07755aebe6,Osundalo Solar Systems,0.8376,0.9091,0.6102,1.0,194.9
+vendor_b,B-0124,place,e36d28c1-6967-4594-924b-54179466b6ff,Csi Control Systems Bv,0.8849,1.0,0.9495,0.5,25.2
+vendor_b,B-0125,place,b08124f7-03a9-49ed-a87f-a3b56373eacb,Berlongshipping,0.9009,0.8667,0.892,1.0,54.0
+vendor_b,B-0126,place,9e68ee90-b04f-4818-ae6f-fa344b8f27f9,Werk Dtc,0.9659,1.0,0.8863,1.0,56.9
+vendor_b,B-0127,place,568e6689-7d0b-45e5-9b47-6212447c32b9,Tailored Lab Solutions,0.9398,1.0,0.7995,1.0,100.3
+vendor_b,B-0128,place,cbd90b89-a3e3-423a-b4ea-465e6b728995,Synthesis Information Technology,0.948,1.0,0.8265,1.0,86.7
+vendor_b,B-0129,place,e9faf664-2538-422d-bd2a-f7cb68326d9e,Satra Transport,0.9909,1.0,0.9696,1.0,15.2
+vendor_b,B-0130,place,e231a02d-da25-449b-930e-61f3f17d9565,De Jong Transport,0.8774,1.0,0.9248,0.5,37.6
+vendor_b,B-0131,place,9fa5f6b2-2183-4b23-af37-e7cf14d6b926,Made By Mila,0.9913,1.0,0.9711,1.0,14.5
+vendor_b,B-0132,place,e9c0f0c3-2c1b-43ab-81e1-ea20a4ddf430,RAP Technologies,0.9818,1.0,0.9392,1.0,30.4
+vendor_b,B-0133,place,138d9a77-53c7-424c-903b-c5a6107d78b2,Cerexagri Werk,0.9762,1.0,0.9206,1.0,39.7
+vendor_b,B-0134,place,db931474-5082-4ca5-ae32-49bf6ceb0ad9,Libbenga Staalbouw Bv,0.9771,1.0,0.9236,1.0,38.2
+vendor_b,B-0135,place,307c9831-dcef-466a-be60-8e50b22cc111,Wdv Bedrijfskleding,0.9852,1.0,0.9505,1.0,24.7
+vendor_b,B-0136,none,,,,,,,
+vendor_b,B-0137,place,4de11fe7-74ef-4ef5-8551-49e5ba54b333,Air Liquide Porthos Cryocap H2,0.9734,1.0,0.9115,1.0,44.3
+vendor_b,B-0138,place,6fab4cbb-7204-4ec3-905e-43db75460501,Vodafone Nederland,0.9883,1.0,0.9611,1.0,19.4
+vendor_b,B-0139,place,0d3964dc-1a34-484f-bef9-c2cde2f749d2,Hooymeijer,0.985,1.0,0.95,1.0,25.0
+vendor_b,B-0140,place,13bf87a1-8347-43cc-90d2-cb54c3af4907,Karl Gross International,0.9706,1.0,0.9019,1.0,49.0
+vendor_b,B-0141,place,bf6a824b-7b36-406e-a406-72b98fe78943,Ballast Nedam Industriebouw,0.9826,1.0,0.9421,1.0,29.0
+vendor_b,B-0142,place,88f54751-5dc1-43ff-9b11-b4eb2020e966,Uvarovsk Terminal,0.971,1.0,0.9035,1.0,48.3
+vendor_b,B-0143,place,da25a9f7-cb10-4014-8ee7-6d7dfbe8e597,"Openwebhost - Websites, Applicaties & Netwerken Met Open Source",0.9904,1.0,0.968,1.0,16.0
+vendor_b,B-0144,place,e53fc107-a75a-46db-bf99-9eced0548b02,Mammoet,0.8221,0.7143,0.8833,1.0,58.3
+vendor_b,B-0145,place,db902f80-de63-47d6-bd99-d549183b5a4f,BP Pernis,0.9906,1.0,0.9685,1.0,15.7
+vendor_b,B-0146,place,e55f333a-6c93-4253-bf80-01e298ff3a02,Westdijk Stevedoring,0.9406,1.0,0.8019,1.0,99.0
+vendor_b,B-0147,place,9a877d4b-1d31-48a9-9507-fd4432619dbc,Jeroen Vereecke,0.8384,1.0,0.7947,0.5,102.7
+vendor_b,B-0148,place,1b5ea0dc-8175-4c24-b3ea-743bf541eac5,Hendrik Veder,0.8546,1.0,0.8488,0.5,75.6
+vendor_b,B-0149,place,36fb1a9b-9cd1-41c2-91de-25798bcc7160,Touch & Go,0.9895,1.0,0.9649,1.0,17.5
+vendor_b,B-0150,place,f0b2116a-1e35-49da-b8f6-864b3ceaf8c8,Wesdorp Transport,0.9794,1.0,0.9313,1.0,34.4
+vendor_b,B-0151,place,56f09e18-a7b9-4d5a-b305-ef3cdbc03707,Rte Logistics Bv,0.8821,1.0,0.9403,0.5,29.9
+vendor_b,B-0152,none,,,,,,,
+vendor_b,B-0153,place,bafdb0de-fc8b-4a40-a5e6-d95026d80ad4,Pod Logistics And Warehousing,0.9525,1.0,0.8418,1.0,79.1
+vendor_b,B-0154,place,ee3cf870-972f-4fc2-8932-b20157d1210e,Mega Transport B.v.,0.9053,1.0,0.6843,1.0,157.8
+vendor_b,B-0155,place,baa539e2-9a47-4eaa-bfd3-02265bdde01d,Peinemann,0.9709,1.0,0.9029,1.0,48.6
+vendor_b,B-0156,place,9e5b95fe-bbfb-4ff9-9061-781b53e645df,Forteck,0.9827,1.0,0.9422,1.0,28.9
+vendor_b,B-0157,none,,,,,,,
+vendor_b,B-0158,place,686e651d-59bf-4b38-a947-4e2fe431d009,Alba Components,0.9924,1.0,0.9748,1.0,12.6
+vendor_b,B-0159,none,,,,,,,
+vendor_b,B-0160,place,3d98477f-46df-4773-85d3-2a775a83024d,Damen Verolme,0.9535,1.0,0.8452,1.0,77.4
+vendor_b,B-0161,place,cde4f11f-1d5a-45ea-b392-6dd2bf06c26f,De Plate Logistics B.v,0.9851,1.0,0.9504,1.0,24.8
+vendor_b,B-0162,place,e135d09c-dfeb-4261-bf7d-4b50d45400a6,Tendenz,0.9556,1.0,0.852,1.0,74.0
+vendor_b,B-0163,place,9eeaea4b-45e6-4cf5-83fb-93a3a8feac7d,Allways Cooling,0.9791,1.0,0.9303,1.0,34.8
+vendor_b,B-0164,place,d68e5b15-35c9-4035-b808-0bc165e7322f,Pwb Inspectie & Agenturen B.v.,0.9194,1.0,0.7312,1.0,134.4
+vendor_b,B-0165,place,461f0aa6-c28a-4641-b20d-4363f8e373e7,Container Hotel,0.8802,1.0,0.9339,0.5,33.1
+vendor_b,B-0166,place,e479dd4b-a983-4422-8dfb-6f4365d7a462,Cargo Terminal Gadering,0.8309,1.0,0.7696,0.5,115.2
+vendor_b,B-0167,place,55e27c8f-45e9-4e80-ae73-c2727f435cb2,Centrum Benelux B.v,0.9622,1.0,0.8739,1.0,63.1
+vendor_b,B-0168,none,,,,,,,
+vendor_b,B-0169,place,43276407-f95d-4501-b9d6-94d2b581483d,Vopak Terminal TTR BV,0.9768,1.0,0.9228,1.0,38.6
+vendor_b,B-0170,none,,,,,,,
+vendor_b,B-0171,place,86b35ca5-28b9-4a3b-bc54-b8a74356e4fd,Urban Reef,0.8514,0.8,0.8381,1.0,81.0
+vendor_b,B-0172,place,2908cb0c-bd48-4e86-8af4-cc84c1eac775,Filtered Media,0.9573,1.0,0.8577,1.0,71.2
+vendor_b,B-0173,place,ce0ce480-add6-46e0-9dcd-fdf543430832,Progeco,0.9857,1.0,0.9523,1.0,23.8
+vendor_b,B-0174,place,465d32ea-9ecd-4a37-9e83-c26f89afd78e,Rotterdam Haven,0.9735,1.0,0.9118,1.0,44.1
+vendor_b,B-0175,place,6e2d2b65-d4ed-4d68-a563-68e5a16d75ca,A.c.t. Logistics,0.9815,1.0,0.9382,1.0,30.9
+vendor_b,B-0176,none,,,,,,,
+vendor_b,B-0177,none,,,,,,,
+vendor_b,B-0178,place,2add6d47-56d4-4e02-8a1b-aaf97511896c,Marine Care,0.9726,1.0,0.9087,1.0,45.7
+vendor_b,B-0179,place,97fa467c-79d7-4902-bf2d-223c3c774797,Exxon Mobil Jetty 2,0.9295,0.8947,0.9405,1.0,29.7
+vendor_b,B-0180,place,df7294e7-fcb1-4bae-bd03-5f3b5aa9ed8f,Offshore Energy - Green Marine,0.9727,1.0,0.9089,1.0,45.6
+vendor_b,B-0181,place,c8d2e373-b3e5-4d0f-a31f-210c40873d0b,Combi Terminal Twente CTT-Rotterdam,0.9404,0.9429,0.8967,1.0,51.7
+vendor_b,B-0182,place,17998edf-16f8-489a-a9ba-d21a77575b96,Vladex B.V.,0.977,1.0,0.9233,1.0,38.3
+vendor_b,B-0183,place,bbaeca94-925f-4ca0-9ed9-a39738ecb91e,rijnmond Gas bv ,0.978,1.0,0.9266,1.0,36.7
+vendor_b,B-0184,place,11453787-f338-4d7a-83b5-ce001b7c2a93,Blue Ocean Brokers BV,0.9926,1.0,0.9754,1.0,12.3
+vendor_b,B-0185,place,72b234d7-73bd-48f4-9d70-476d5a5c4f65,Poly Marine Fender Systems,0.9561,1.0,0.8537,1.0,73.2
+vendor_b,B-0186,place,f42b13f5-7482-4695-8fe8-2dc4e7fd4309,Central Shipping (holland) B.v.,0.9933,1.0,0.9778,1.0,11.1
+vendor_b,B-0187,place,38cc3b04-ee6b-425f-b90f-ec8d995f1d0f,Baosen Suntop Europe B.v,0.9342,1.0,0.7806,1.0,109.7
+vendor_b,B-0188,place,0f328ca9-1db0-4ae4-a3e6-09c2c16728c5,Eotc,0.9681,1.0,0.8936,1.0,53.2
+vendor_b,B-0189,none,,,,,,,
+vendor_b,B-0190,place,77148242-a7da-4047-be4b-d4c1fe1f7f88,"A.j. Barendregt ""gww""",0.9678,1.0,0.8926,1.0,53.7
+vendor_b,B-0191,place,22322449-a0ff-4b75-8916-759afa4279f5,Novadock,0.9784,1.0,0.928,1.0,36.0
+vendor_b,B-0192,place,3ca30747-23ba-46fb-92be-d52196b788fc,Hoefnagel Sportprijzen,0.9877,1.0,0.9589,1.0,20.6
+vendor_b,B-0193,place,81f7f49a-b351-41dd-8222-53666b800415,Jansven Bouwservice Jansven Betonboringen,0.9591,0.9394,0.9647,1.0,17.6
+vendor_b,B-0194,place,c8e9adf9-4dba-4ef5-aa95-8bb5adfe76d4,Schweisserteam Benelux,0.971,1.0,0.9035,1.0,48.3
+vendor_b,B-0195,place,26e668a9-518a-449d-adcc-2caf90342bef,Uxit,0.9662,1.0,0.8872,1.0,56.4
+vendor_b,B-0196,none,,,,,,,
+vendor_b,B-0197,place,11c9c99c-88fb-41fc-80bb-65bcd5237daf,Jeeps And More,0.9528,1.0,0.8425,1.0,78.7
+vendor_b,B-0198,none,,,,,,,
+vendor_b,B-0199,place,2bad5e60-7c83-41a4-9767-f4ff88a9d57c,Koster Solution Partner,0.985,1.0,0.9501,1.0,25.0
+vendor_b,B-0200,none,,,,,,,
+vendor_b,B-0201,place,d52ac2c5-83c7-47e8-8b95-d8fc4bfa2581,Polaris360,0.9736,1.0,0.912,1.0,44.0
+vendor_b,B-0202,place,ec086bcd-0df4-43ab-81c2-ffa51cb62644,Technische Handelsonderneming J. Hersbach B.v.,0.9914,1.0,0.9714,1.0,14.3
+vendor_b,B-0203,place,2f467905-db40-4557-b532-aa7603a590b0,Van Aken & Backer Meubelmakerij,0.8818,1.0,0.9393,0.5,30.3
+vendor_b,B-0204,place,520359e8-0fa3-4bc7-a64e-65ac8db97f42,Togetthere Forwarding And Shipping,0.9427,1.0,0.8089,1.0,95.6
+vendor_b,B-0205,place,15f59c0c-6c56-450e-8077-98f46aadce5e,Строительная Компания В Нидерландах - Bouwmasons,0.9641,1.0,0.8805,1.0,59.8
+vendor_b,B-0206,place,48a0f459-d068-4141-a88b-a8fec25ba609,Shootlight.nl,0.9355,1.0,0.785,1.0,107.5
+vendor_b,B-0207,none,,,,,,,
+vendor_b,B-0208,place,de442a2c-b6b5-4826-95bf-308f54c2f6f6,Turbofileservice,0.9724,1.0,0.908,1.0,46.0
+vendor_b,B-0209,place,c7c1a19e-23d5-4b7e-b490-9d86e6d756aa,Atlantic Pacific Logistics Bv Netherlands,0.9656,1.0,0.8853,1.0,57.4
+vendor_b,B-0210,place,aad4c468-aece-4f22-9fd5-9ce7a203af9f,Metaal Recycling De Visser,0.9596,1.0,0.8655,1.0,67.3
+vendor_b,B-0211,place,71bff586-a2a3-423d-afee-8ce2cb4cd979,S. Post Transport B.v.,0.9708,1.0,0.9028,1.0,48.6
+vendor_b,B-0212,none,,,,,,,
+vendor_b,B-0213,place,34357596-2e60-4401-831e-cd73eeeeb3c8,"Thermoprobe, Inc. :: Portable Measurement For Petroleum, Bulk Liquids And Laboratory",0.9683,1.0,0.8944,1.0,52.8
+vendor_b,B-0214,place,8663698a-6413-404c-803b-7a42bc11b597,ExxonMobil Chemical,0.9538,1.0,0.846,1.0,77.0
+vendor_b,B-0215,place,8a2a4c15-8691-4e3b-a8a2-859a236f0c69,I-teq B.v.,0.9764,1.0,0.9213,1.0,39.3
+vendor_b,B-0216,place,322c10a7-e4f8-4d0a-b84c-b195f95be4ba,D.w.t. Transportbemiddeling En Transport,0.9817,1.0,0.939,1.0,30.5
+vendor_b,B-0217,place,3bd4d776-b28a-49ce-849d-88a2cb6fb404,Usocore Bv,0.8456,0.7143,0.9615,1.0,19.3
+vendor_b,B-0218,place,5ed7ce80-87d6-4843-95c5-8ba5abed290e,P2s B.v.,0.9695,1.0,0.8985,1.0,50.8
+vendor_b,B-0219,place,4462a01a-f645-417a-bf85-2726b79b1aae,Afvalbrengpunt Gemeente Vlaardingen,0.8572,1.0,0.8575,0.5,71.3
+vendor_b,B-0220,place,e216a9bb-5eac-4407-b8db-20e8007199b4,Inspectorate Netherlands BV,0.8957,1.0,0.6523,1.0,173.8
+vendor_b,B-0221,none,,,,,,,
+vendor_b,B-0222,none,,,,,,,
+vendor_b,B-0223,place,37968507-8276-4b1b-a87a-af9c5d368864,Trapeze Software Nederland B.v.,0.9323,1.0,0.7742,1.0,112.9
+vendor_b,B-0224,place,88057648-0ea7-4391-811b-088fd93a854b,RBC,0.9768,1.0,0.9226,1.0,38.7
+vendor_b,B-0225,place,7febb2c0-9987-47ff-ba71-d99fb64c1c1e,Marinetrans,0.9615,1.0,0.8716,1.0,64.2
+vendor_b,B-0226,place,59b06281-1fa7-4447-9d87-49ec12ca5bfc,Dnz Transport & Koeriersdiensten Bv,0.9567,1.0,0.8557,1.0,72.2
+vendor_b,B-0227,place,7217e696-10f6-442d-a7fa-a2f44c587fb1,Vg Energy Storage B.v.,0.9847,1.0,0.949,1.0,25.5
+vendor_b,B-0228,place,1422b81b-5b2b-4490-a8a0-5f21af08ada9,Kombirail Europe Bv,0.9905,1.0,0.9682,1.0,15.9
+vendor_b,B-0229,place,ca41bfab-c988-45ce-aa93-d0bdecf9268a,Mt Cobaltwater,0.9115,0.8571,0.9432,1.0,28.4
+vendor_b,B-0230,place,3c9516ab-d357-4631-8e56-457035ad38a2,Pro6com B.v.,0.993,1.0,0.9768,1.0,11.6
+vendor_b,B-0231,place,cc933a3b-f61c-4536-b308-4b8cdbe37fa2,Nam Magazijn Pu West,0.9482,1.0,0.8273,1.0,86.3
+vendor_b,B-0232,place,28e29a2d-7c43-4aa6-9df3-a832402351da,Ssc Consolidation,0.9464,1.0,0.8214,1.0,89.3
+vendor_b,B-0233,place,87adb056-9e55-4a95-b63f-2c3809f510fd,Sti Services Bv,0.9501,1.0,0.8335,1.0,83.2
+vendor_b,B-0234,none,,,,,,,
+vendor_b,B-0235,place,57505d2a-e6dc-4ee8-a6f7-a685e872dfc3,Vlaardingen,0.892,1.0,0.9732,0.5,13.4
+vendor_b,B-0236,place,d21318bb-a69b-40a7-8b9a-b846f8049f6f,Cordobond International Bv,0.9724,1.0,0.9081,1.0,45.9
+vendor_b,B-0237,place,57345b1b-58ee-4586-b41c-e63d115ea900,Arkema B.V.,0.9921,1.0,0.9737,1.0,13.1
+vendor_b,B-0238,place,83826cb6-beec-4958-8cf2-37208b27d871,Bontrans Transport En Opslag,0.9291,1.0,0.7635,1.0,118.2
+vendor_b,B-0239,none,,,,,,,
+vendor_b,B-0240,place,c6084ae5-a2f7-4a63-b69f-4125a65a3c83,Bij Lisa,0.8604,1.0,0.8681,0.5,65.9
+vendor_b,B-0241,place,8c1c1183-f666-4882-966e-e722714bc623,SGS Nederland,0.9745,1.0,0.9149,1.0,42.5
+vendor_b,B-0242,place,d82cb2f1-17a3-45f2-9ed5-31154fc1eeb7,Logwise Transport BV,0.8964,1.0,0.6545,1.0,172.7
+vendor_b,B-0243,place,e6e526aa-4ec4-431e-8dd0-d9dffc44811f,Chlin Cosmetics,0.9703,1.0,0.9009,1.0,49.5
+vendor_b,B-0244,place,a29a5aa7-53f4-4edc-8d42-aa66cb751766,HM Group,0.9641,1.0,0.8802,1.0,59.9
+vendor_b,B-0245,place,61ca26ff-d376-43ab-9659-4f337a5c3e2b,R.e.verhuur En Transport,0.977,1.0,0.9234,1.0,38.3

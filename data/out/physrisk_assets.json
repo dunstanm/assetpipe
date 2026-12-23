@@ -1,0 +1,1918 @@
+{
+ "items": [
+  {
+   "id": "E000001",
+   "latitude": 51.89104,
+   "longitude": 4.38648,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000002",
+   "latitude": 51.898352,
+   "longitude": 4.314016,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000003",
+   "latitude": 51.898897,
+   "longitude": 4.332852,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000004",
+   "latitude": 51.867439,
+   "longitude": 4.37463,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000005",
+   "latitude": 51.90307,
+   "longitude": 4.315221,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000006",
+   "latitude": 51.887224,
+   "longitude": 4.420399,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000007",
+   "latitude": 51.901879,
+   "longitude": 4.329323,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000008",
+   "latitude": 51.900318,
+   "longitude": 4.342023,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000009",
+   "latitude": 51.902531,
+   "longitude": 4.372477,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000010",
+   "latitude": 51.902905,
+   "longitude": 4.332066,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000011",
+   "latitude": 51.864671,
+   "longitude": 4.377003,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000012",
+   "latitude": 51.899109,
+   "longitude": 4.330936,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000013",
+   "latitude": 51.901522,
+   "longitude": 4.257152,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000014",
+   "latitude": 51.872104,
+   "longitude": 4.372195,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000015",
+   "latitude": 51.900499,
+   "longitude": 4.310621,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000016",
+   "latitude": 51.886034,
+   "longitude": 4.41631,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000017",
+   "latitude": 51.904886,
+   "longitude": 4.411326,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000018",
+   "latitude": 51.874104,
+   "longitude": 4.283026,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000019",
+   "latitude": 51.903533,
+   "longitude": 4.241406,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000020",
+   "latitude": 51.865555,
+   "longitude": 4.382434,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000021",
+   "latitude": 51.869387,
+   "longitude": 4.371803,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000022",
+   "latitude": 51.903059,
+   "longitude": 4.307813,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000023",
+   "latitude": 51.886306,
+   "longitude": 4.260203,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000024",
+   "latitude": 51.872408,
+   "longitude": 4.374388,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000025",
+   "latitude": 51.87214,
+   "longitude": 4.372224,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000026",
+   "latitude": 51.90307,
+   "longitude": 4.324916,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000027",
+   "latitude": 51.90456,
+   "longitude": 4.349446,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000028",
+   "latitude": 51.877026,
+   "longitude": 4.397262,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000029",
+   "latitude": 51.877723,
+   "longitude": 4.322237,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000030",
+   "latitude": 51.880221,
+   "longitude": 4.262326,
+   "occupancy_code": 1305
+  },
+  {
+   "id": "E000031",
+   "latitude": 51.893495,
+   "longitude": 4.375855,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000032",
+   "latitude": 51.902855,
+   "longitude": 4.325168,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000033",
+   "latitude": 51.876312,
+   "longitude": 4.272544,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000034",
+   "latitude": 51.878802,
+   "longitude": 4.282117,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000035",
+   "latitude": 51.904155,
+   "longitude": 4.313817,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000036",
+   "latitude": 51.886074,
+   "longitude": 4.398589,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000037",
+   "latitude": 51.885498,
+   "longitude": 4.241378,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000038",
+   "latitude": 51.904718,
+   "longitude": 4.411734,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000039",
+   "latitude": 51.890302,
+   "longitude": 4.269404,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000040",
+   "latitude": 51.87707,
+   "longitude": 4.243468,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000041",
+   "latitude": 51.903349,
+   "longitude": 4.332656,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000042",
+   "latitude": 51.93963,
+   "longitude": 4.219309,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000043",
+   "latitude": 51.884891,
+   "longitude": 4.257466,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000044",
+   "latitude": 51.870746,
+   "longitude": 4.362083,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000045",
+   "latitude": 51.886566,
+   "longitude": 4.472941,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000046",
+   "latitude": 51.886431,
+   "longitude": 4.398266,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000047",
+   "latitude": 51.881235,
+   "longitude": 4.29004,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000048",
+   "latitude": 51.892984,
+   "longitude": 4.261637,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000049",
+   "latitude": 51.899468,
+   "longitude": 4.329457,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000050",
+   "latitude": 51.879142,
+   "longitude": 4.27072,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000051",
+   "latitude": 51.90326,
+   "longitude": 4.412354,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000052",
+   "latitude": 51.903404,
+   "longitude": 4.353211,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000053",
+   "latitude": 51.867406,
+   "longitude": 4.375577,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000054",
+   "latitude": 51.888448,
+   "longitude": 4.414152,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000055",
+   "latitude": 51.904188,
+   "longitude": 4.375963,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000056",
+   "latitude": 51.871703,
+   "longitude": 4.376327,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000057",
+   "latitude": 51.904544,
+   "longitude": 4.376568,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000058",
+   "latitude": 51.900488,
+   "longitude": 4.235045,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000059",
+   "latitude": 51.896109,
+   "longitude": 4.301851,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000060",
+   "latitude": 51.883712,
+   "longitude": 4.205355,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000061",
+   "latitude": 51.904015,
+   "longitude": 4.372233,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000062",
+   "latitude": 51.872972,
+   "longitude": 4.37618,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000063",
+   "latitude": 51.903199,
+   "longitude": 4.330086,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000064",
+   "latitude": 51.914503,
+   "longitude": 4.3354,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000065",
+   "latitude": 51.869913,
+   "longitude": 4.413723,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000066",
+   "latitude": 51.904711,
+   "longitude": 4.376161,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000067",
+   "latitude": 51.87254,
+   "longitude": 4.375746,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000068",
+   "latitude": 51.90364,
+   "longitude": 4.315566,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000069",
+   "latitude": 51.885905,
+   "longitude": 4.401458,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000070",
+   "latitude": 51.872526,
+   "longitude": 4.373502,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000071",
+   "latitude": 51.898567,
+   "longitude": 4.315083,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000072",
+   "latitude": 51.867754,
+   "longitude": 4.37847,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000073",
+   "latitude": 51.86966,
+   "longitude": 4.256944,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000074",
+   "latitude": 51.867502,
+   "longitude": 4.380407,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000075",
+   "latitude": 51.874391,
+   "longitude": 4.410618,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000076",
+   "latitude": 51.888839,
+   "longitude": 4.396342,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000077",
+   "latitude": 51.896098,
+   "longitude": 4.346882,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000078",
+   "latitude": 51.890207,
+   "longitude": 4.405522,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000079",
+   "latitude": 51.870939,
+   "longitude": 4.252786,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000080",
+   "latitude": 51.871691,
+   "longitude": 4.378336,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000081",
+   "latitude": 51.869291,
+   "longitude": 4.375439,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000082",
+   "latitude": 51.903066,
+   "longitude": 4.318085,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000083",
+   "latitude": 51.866154,
+   "longitude": 4.373216,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000084",
+   "latitude": 51.8692,
+   "longitude": 4.36997,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000085",
+   "latitude": 51.902481,
+   "longitude": 4.308215,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000086",
+   "latitude": 51.898835,
+   "longitude": 4.417894,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000087",
+   "latitude": 51.86942,
+   "longitude": 4.371914,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000088",
+   "latitude": 51.868571,
+   "longitude": 4.41614,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000089",
+   "latitude": 51.904683,
+   "longitude": 4.327629,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000090",
+   "latitude": 51.903849,
+   "longitude": 4.376457,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000091",
+   "latitude": 51.888062,
+   "longitude": 4.313732,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000092",
+   "latitude": 51.868482,
+   "longitude": 4.378256,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000093",
+   "latitude": 51.872016,
+   "longitude": 4.374784,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000094",
+   "latitude": 51.903882,
+   "longitude": 4.310088,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000095",
+   "latitude": 51.898564,
+   "longitude": 4.234536,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000096",
+   "latitude": 51.904785,
+   "longitude": 4.330604,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000097",
+   "latitude": 51.895242,
+   "longitude": 4.36987,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000098",
+   "latitude": 51.896072,
+   "longitude": 4.370401,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000099",
+   "latitude": 51.884945,
+   "longitude": 4.39703,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000100",
+   "latitude": 51.90357,
+   "longitude": 4.374176,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000101",
+   "latitude": 51.898197,
+   "longitude": 4.354654,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000102",
+   "latitude": 51.903455,
+   "longitude": 4.412257,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000103",
+   "latitude": 51.900265,
+   "longitude": 4.34261,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000104",
+   "latitude": 51.898392,
+   "longitude": 4.315516,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000105",
+   "latitude": 51.871064,
+   "longitude": 4.252877,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000106",
+   "latitude": 51.868515,
+   "longitude": 4.378719,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000107",
+   "latitude": 51.899972,
+   "longitude": 4.330013,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000108",
+   "latitude": 51.871484,
+   "longitude": 4.373328,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000109",
+   "latitude": 51.904715,
+   "longitude": 4.41429,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000110",
+   "latitude": 51.867895,
+   "longitude": 4.362357,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000111",
+   "latitude": 51.902857,
+   "longitude": 4.241313,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000112",
+   "latitude": 51.903496,
+   "longitude": 4.310217,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000113",
+   "latitude": 51.930233,
+   "longitude": 4.283553,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000114",
+   "latitude": 51.893386,
+   "longitude": 4.418792,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000115",
+   "latitude": 51.900446,
+   "longitude": 4.335699,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000116",
+   "latitude": 51.870716,
+   "longitude": 4.34522,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000117",
+   "latitude": 51.864864,
+   "longitude": 4.392952,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000118",
+   "latitude": 51.872468,
+   "longitude": 4.230847,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000119",
+   "latitude": 51.867338,
+   "longitude": 4.2708,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000120",
+   "latitude": 51.886459,
+   "longitude": 4.280752,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000121",
+   "latitude": 51.902343,
+   "longitude": 4.23872,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000122",
+   "latitude": 51.872367,
+   "longitude": 4.378502,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000123",
+   "latitude": 51.882788,
+   "longitude": 4.225565,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000124",
+   "latitude": 51.890158,
+   "longitude": 4.403205,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000125",
+   "latitude": 51.890287,
+   "longitude": 4.405422,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000126",
+   "latitude": 51.872949,
+   "longitude": 4.375615,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000127",
+   "latitude": 51.895728,
+   "longitude": 4.372372,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000128",
+   "latitude": 51.901129,
+   "longitude": 4.399229,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000129",
+   "latitude": 51.90352,
+   "longitude": 4.310249,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000130",
+   "latitude": 51.899656,
+   "longitude": 4.328465,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000131",
+   "latitude": 51.890892,
+   "longitude": 4.374424,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000132",
+   "latitude": 51.875558,
+   "longitude": 4.295488,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000133",
+   "latitude": 51.880406,
+   "longitude": 4.303977,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000134",
+   "latitude": 51.896811,
+   "longitude": 4.405518,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000135",
+   "latitude": 51.867002,
+   "longitude": 4.267234,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000136",
+   "latitude": 51.870243,
+   "longitude": 4.259671,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000137",
+   "latitude": 51.961672,
+   "longitude": 4.314616,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000138",
+   "latitude": 51.871441,
+   "longitude": 4.419611,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000139",
+   "latitude": 51.866347,
+   "longitude": 4.380684,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000140",
+   "latitude": 51.888432,
+   "longitude": 4.290259,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000141",
+   "latitude": 51.866862,
+   "longitude": 4.378116,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000142",
+   "latitude": 51.869979,
+   "longitude": 4.260004,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000143",
+   "latitude": 51.8737,
+   "longitude": 4.279599,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000144",
+   "latitude": 51.866214,
+   "longitude": 4.3758,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000145",
+   "latitude": 51.903967,
+   "longitude": 4.376922,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000146",
+   "latitude": 51.903383,
+   "longitude": 4.33188,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000147",
+   "latitude": 51.874971,
+   "longitude": 4.215524,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000148",
+   "latitude": 51.898302,
+   "longitude": 4.418495,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000149",
+   "latitude": 51.870469,
+   "longitude": 4.300814,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000150",
+   "latitude": 51.895756,
+   "longitude": 4.340455,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000151",
+   "latitude": 51.8841,
+   "longitude": 4.324692,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000152",
+   "latitude": 51.876855,
+   "longitude": 4.266452,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000153",
+   "latitude": 51.872684,
+   "longitude": 4.324854,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000154",
+   "latitude": 51.891733,
+   "longitude": 4.323851,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000155",
+   "latitude": 51.869501,
+   "longitude": 4.417998,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000156",
+   "latitude": 51.895988,
+   "longitude": 4.419459,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000157",
+   "latitude": 51.857019,
+   "longitude": 4.20321,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000158",
+   "latitude": 51.886761,
+   "longitude": 4.536057,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000159",
+   "latitude": 51.902682,
+   "longitude": 4.309072,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000160",
+   "latitude": 51.872192,
+   "longitude": 4.372666,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000161",
+   "latitude": 51.878473,
+   "longitude": 4.358713,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000162",
+   "latitude": 51.874922,
+   "longitude": 4.278123,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000163",
+   "latitude": 51.888076,
+   "longitude": 4.389011,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000164",
+   "latitude": 51.887933,
+   "longitude": 4.351658,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000165",
+   "latitude": 51.872555,
+   "longitude": 4.377995,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000166",
+   "latitude": 51.87258,
+   "longitude": 4.351536,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000167",
+   "latitude": 51.903934,
+   "longitude": 4.376388,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000168",
+   "latitude": 51.866975,
+   "longitude": 4.379631,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000169",
+   "latitude": 51.89897,
+   "longitude": 4.331099,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000170",
+   "latitude": 51.870824,
+   "longitude": 4.253368,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000171",
+   "latitude": 51.886223,
+   "longitude": 4.398131,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000172",
+   "latitude": 51.903139,
+   "longitude": 4.311036,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000173",
+   "latitude": 51.90504,
+   "longitude": 4.354091,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000174",
+   "latitude": 51.869193,
+   "longitude": 4.374274,
+   "occupancy_code": 1305
+  },
+  {
+   "id": "E000175",
+   "latitude": 51.88437,
+   "longitude": 4.316972,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000176",
+   "latitude": 51.90097,
+   "longitude": 4.345499,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000177",
+   "latitude": 51.902506,
+   "longitude": 4.307988,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000178",
+   "latitude": 51.883684,
+   "longitude": 4.317473,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000179",
+   "latitude": 51.903606,
+   "longitude": 4.310607,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000180",
+   "latitude": 51.892249,
+   "longitude": 4.339118,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000181",
+   "latitude": 51.904421,
+   "longitude": 4.332875,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000182",
+   "latitude": 51.875957,
+   "longitude": 4.302705,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000183",
+   "latitude": 51.868694,
+   "longitude": 4.373971,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000184",
+   "latitude": 51.891261,
+   "longitude": 4.369207,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000185",
+   "latitude": 51.867352,
+   "longitude": 4.410416,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000186",
+   "latitude": 51.870373,
+   "longitude": 4.302125,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000187",
+   "latitude": 51.891085,
+   "longitude": 4.338638,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000188",
+   "latitude": 51.920373,
+   "longitude": 4.412018,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000189",
+   "latitude": 51.873341,
+   "longitude": 4.24685,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000190",
+   "latitude": 51.88501,
+   "longitude": 4.363251,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000191",
+   "latitude": 51.793691,
+   "longitude": 4.331689,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000192",
+   "latitude": 51.87868,
+   "longitude": 4.322555,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000193",
+   "latitude": 51.894004,
+   "longitude": 4.403686,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000194",
+   "latitude": 51.867636,
+   "longitude": 4.376314,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000195",
+   "latitude": 51.86623,
+   "longitude": 4.355357,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000196",
+   "latitude": 51.88042,
+   "longitude": 4.287714,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000197",
+   "latitude": 51.903083,
+   "longitude": 4.314303,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000198",
+   "latitude": 51.867851,
+   "longitude": 4.380991,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000199",
+   "latitude": 51.898507,
+   "longitude": 4.32989,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000200",
+   "latitude": 51.871765,
+   "longitude": 4.371742,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000201",
+   "latitude": 51.884297,
+   "longitude": 4.296693,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000202",
+   "latitude": 51.901282,
+   "longitude": 4.316243,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000203",
+   "latitude": 51.867679,
+   "longitude": 4.373723,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000204",
+   "latitude": 51.869388,
+   "longitude": 4.419125,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000205",
+   "latitude": 51.903614,
+   "longitude": 4.365172,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000206",
+   "latitude": 51.888552,
+   "longitude": 4.284974,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000207",
+   "latitude": 51.904053,
+   "longitude": 4.330863,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000208",
+   "latitude": 51.870229,
+   "longitude": 4.246292,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000209",
+   "latitude": 51.890237,
+   "longitude": 4.374258,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000210",
+   "latitude": 51.894345,
+   "longitude": 4.373019,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000211",
+   "latitude": 51.868152,
+   "longitude": 4.378378,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000212",
+   "latitude": 51.904761,
+   "longitude": 4.351415,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000213",
+   "latitude": 51.877454,
+   "longitude": 4.20881,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000214",
+   "latitude": 51.817056,
+   "longitude": 4.390711,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000215",
+   "latitude": 51.871397,
+   "longitude": 4.260118,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000216",
+   "latitude": 51.8894,
+   "longitude": 4.238665,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000217",
+   "latitude": 51.87014,
+   "longitude": 4.352704,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000218",
+   "latitude": 51.903208,
+   "longitude": 4.316917,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000219",
+   "latitude": 51.866732,
+   "longitude": 4.297087,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000220",
+   "latitude": 51.88254,
+   "longitude": 4.290093,
+   "occupancy_code": 1305
+  },
+  {
+   "id": "E000221",
+   "latitude": 51.891837,
+   "longitude": 4.376071,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000222",
+   "latitude": 51.901649,
+   "longitude": 4.312054,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000223",
+   "latitude": 51.897001,
+   "longitude": 4.278127,
+   "occupancy_code": 1305
+  },
+  {
+   "id": "E000224",
+   "latitude": 51.89274,
+   "longitude": 4.282331,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000225",
+   "latitude": 51.899601,
+   "longitude": 4.231979,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000226",
+   "latitude": 51.901466,
+   "longitude": 4.237937,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000227",
+   "latitude": 51.903291,
+   "longitude": 4.384126,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000228",
+   "latitude": 51.902884,
+   "longitude": 4.331571,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000229",
+   "latitude": 51.868553,
+   "longitude": 4.184197,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000230",
+   "latitude": 51.868627,
+   "longitude": 4.310015,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000231",
+   "latitude": 51.891918,
+   "longitude": 4.337825,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000232",
+   "latitude": 51.891633,
+   "longitude": 4.372264,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000233",
+   "latitude": 51.903243,
+   "longitude": 4.312828,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000234",
+   "latitude": 51.87852,
+   "longitude": 4.349858,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000235",
+   "latitude": 51.902972,
+   "longitude": 4.397333,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000236",
+   "latitude": 51.866229,
+   "longitude": 4.355842,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000237",
+   "latitude": 51.893432,
+   "longitude": 4.388497,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000238",
+   "latitude": 51.879175,
+   "longitude": 4.321606,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000239",
+   "latitude": 51.904334,
+   "longitude": 4.351444,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000240",
+   "latitude": 51.869991,
+   "longitude": 4.257488,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000241",
+   "latitude": 51.902981,
+   "longitude": 4.325024,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000242",
+   "latitude": 51.901996,
+   "longitude": 4.346885,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000243",
+   "latitude": 51.883884,
+   "longitude": 4.256027,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000244",
+   "latitude": 51.943269,
+   "longitude": 4.3916,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000245",
+   "latitude": 51.885365,
+   "longitude": 4.257706,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000246",
+   "latitude": 51.869981,
+   "longitude": 4.376496,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000247",
+   "latitude": 51.903868,
+   "longitude": 4.407485,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000248",
+   "latitude": 51.871022,
+   "longitude": 4.37816,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000249",
+   "latitude": 51.885294,
+   "longitude": 4.318909,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000250",
+   "latitude": 51.885467,
+   "longitude": 4.257524,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000251",
+   "latitude": 51.902779,
+   "longitude": 4.331533,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000252",
+   "latitude": 51.898847,
+   "longitude": 4.314463,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000253",
+   "latitude": 51.927187,
+   "longitude": 4.272012,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000254",
+   "latitude": 51.873025,
+   "longitude": 4.376979,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000255",
+   "latitude": 51.882095,
+   "longitude": 4.217337,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000256",
+   "latitude": 51.895864,
+   "longitude": 4.419335,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000257",
+   "latitude": 51.87796,
+   "longitude": 4.238412,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000258",
+   "latitude": 51.865202,
+   "longitude": 4.245418,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000259",
+   "latitude": 51.939848,
+   "longitude": 4.355551,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000260",
+   "latitude": 51.901699,
+   "longitude": 4.328998,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000261",
+   "latitude": 51.904242,
+   "longitude": 4.330864,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000262",
+   "latitude": 51.872898,
+   "longitude": 4.405281,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000263",
+   "latitude": 51.891157,
+   "longitude": 4.368254,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000264",
+   "latitude": 51.889034,
+   "longitude": 4.326499,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000265",
+   "latitude": 51.871054,
+   "longitude": 4.453789,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000266",
+   "latitude": 51.90374,
+   "longitude": 4.338152,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000267",
+   "latitude": 51.888433,
+   "longitude": 4.4107,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000268",
+   "latitude": 51.869595,
+   "longitude": 4.261183,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000269",
+   "latitude": 51.892406,
+   "longitude": 4.357662,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000270",
+   "latitude": 51.905408,
+   "longitude": 4.36591,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000271",
+   "latitude": 51.880034,
+   "longitude": 4.222361,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000272",
+   "latitude": 51.872638,
+   "longitude": 4.372493,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000273",
+   "latitude": 51.904166,
+   "longitude": 4.368733,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000274",
+   "latitude": 51.944778,
+   "longitude": 4.364281,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000275",
+   "latitude": 51.868883,
+   "longitude": 4.369145,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000276",
+   "latitude": 51.880118,
+   "longitude": 4.222821,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000277",
+   "latitude": 51.874393,
+   "longitude": 4.214675,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000278",
+   "latitude": 51.917544,
+   "longitude": 4.242168,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000279",
+   "latitude": 51.903772,
+   "longitude": 4.330907,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000280",
+   "latitude": 51.90301,
+   "longitude": 4.40781,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000281",
+   "latitude": 51.903178,
+   "longitude": 4.241645,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000282",
+   "latitude": 51.872135,
+   "longitude": 4.372286,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000283",
+   "latitude": 51.898412,
+   "longitude": 4.418767,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000284",
+   "latitude": 51.933939,
+   "longitude": 4.322135,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000285",
+   "latitude": 51.884653,
+   "longitude": 4.256682,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000286",
+   "latitude": 51.870129,
+   "longitude": 4.279941,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000287",
+   "latitude": 51.880734,
+   "longitude": 4.221103,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000288",
+   "latitude": 51.894038,
+   "longitude": 4.40215,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000289",
+   "latitude": 51.900578,
+   "longitude": 4.397403,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000290",
+   "latitude": 51.875706,
+   "longitude": 4.387596,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000291",
+   "latitude": 51.886305,
+   "longitude": 4.417171,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000292",
+   "latitude": 51.892476,
+   "longitude": 4.293376,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000293",
+   "latitude": 51.873291,
+   "longitude": 4.375802,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000294",
+   "latitude": 51.894384,
+   "longitude": 4.280526,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000295",
+   "latitude": 51.902631,
+   "longitude": 4.307401,
+   "occupancy_code": 1150
+  },
+  {
+   "id": "E000296",
+   "latitude": 51.881351,
+   "longitude": 4.220614,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000297",
+   "latitude": 51.892921,
+   "longitude": 4.368471,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000298",
+   "latitude": 51.87126,
+   "longitude": 4.374727,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000299",
+   "latitude": 51.903043,
+   "longitude": 4.412647,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000300",
+   "latitude": 51.866316,
+   "longitude": 4.406237,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000301",
+   "latitude": 51.892093,
+   "longitude": 4.387353,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000302",
+   "latitude": 51.917754,
+   "longitude": 4.387738,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000303",
+   "latitude": 51.899024,
+   "longitude": 4.365628,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000304",
+   "latitude": 51.88441,
+   "longitude": 4.325842,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000305",
+   "latitude": 51.890164,
+   "longitude": 4.386193,
+   "occupancy_code": 1104
+  },
+  {
+   "id": "E000306",
+   "latitude": 51.902888,
+   "longitude": 4.374877,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000307",
+   "latitude": 51.90108,
+   "longitude": 4.309858,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000308",
+   "latitude": 51.900063,
+   "longitude": 4.235466,
+   "occupancy_code": 1000
+  },
+  {
+   "id": "E000309",
+   "latitude": 51.86733,
+   "longitude": 4.374121,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000310",
+   "latitude": 51.914681,
+   "longitude": 4.248411,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000311",
+   "latitude": 51.895373,
+   "longitude": 4.348434,
+   "occupancy_code": 1100
+  },
+  {
+   "id": "E000312",
+   "latitude": 51.870564,
+   "longitude": 4.245435,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000313",
+   "latitude": 51.889997,
+   "longitude": 4.408932,
+   "occupancy_code": 1256
+  },
+  {
+   "id": "E000314",
+   "latitude": 51.904118,
+   "longitude": 4.310746,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000315",
+   "latitude": 51.902553,
+   "longitude": 4.310389,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000316",
+   "latitude": 51.887534,
+   "longitude": 4.235625,
+   "occupancy_code": 1122
+  },
+  {
+   "id": "E000317",
+   "latitude": 51.908453,
+   "longitude": 4.406091,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000318",
+   "latitude": 51.867725,
+   "longitude": 4.374859,
+   "occupancy_code": 1102
+  },
+  {
+   "id": "E000319",
+   "latitude": 51.889068,
+   "longitude": 4.386592,
+   "occupancy_code": 1256
+  }
+ ]
+}

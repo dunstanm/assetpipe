@@ -1,0 +1,122 @@
+entity_id,check_name,members,detail
+E000107,needs_review,vendor_a:A-0107,a possible match in the other source was not merged; see pairs.csv
+E000142,needs_review,vendor_a:A-0142,a possible match in the other source was not merged; see pairs.csv
+E000159,needs_review,vendor_a:A-0159,a possible match in the other source was not merged; see pairs.csv
+E000161,needs_review,vendor_a:A-0161;vendor_b:B-0029,a possible match in the other source was not merged; see pairs.csv
+E000172,needs_review,vendor_a:A-0172,a possible match in the other source was not merged; see pairs.csv
+E000176,needs_review,vendor_a:A-0176,a possible match in the other source was not merged; see pairs.csv
+E000177,needs_review,vendor_a:A-0177,a possible match in the other source was not merged; see pairs.csv
+E000203,needs_review,vendor_a:A-0203,a possible match in the other source was not merged; see pairs.csv
+E000234,needs_review,vendor_a:A-0234,a possible match in the other source was not merged; see pairs.csv
+E000242,needs_review,vendor_b:B-0002,a possible match in the other source was not merged; see pairs.csv
+E000260,needs_review,vendor_b:B-0061,a possible match in the other source was not merged; see pairs.csv
+E000268,needs_review,vendor_b:B-0101,a possible match in the other source was not merged; see pairs.csv
+E000295,needs_review,vendor_b:B-0170,a possible match in the other source was not merged; see pairs.csv
+E000309,needs_review,vendor_b:B-0208,a possible match in the other source was not merged; see pairs.csv
+E000314,needs_review,vendor_b:B-0234,a possible match in the other source was not merged; see pairs.csv
+E000315,needs_review,vendor_b:B-0236,a possible match in the other source was not merged; see pairs.csv
+E000016,no_gers,vendor_a:A-0016,no Overture place could be linked
+E000039,no_gers,vendor_a:A-0039,no Overture place could be linked
+E000042,no_gers,vendor_a:A-0042,no Overture place could be linked
+E000043,no_gers,vendor_a:A-0043,no Overture place could be linked
+E000045,no_gers,vendor_a:A-0045,no Overture place could be linked
+E000047,no_gers,vendor_a:A-0047;vendor_b:B-0176,no Overture place could be linked
+E000058,no_gers,vendor_a:A-0058,no Overture place could be linked
+E000059,no_gers,vendor_a:A-0059;vendor_b:B-0103,no Overture place could be linked
+E000060,no_gers,vendor_a:A-0060,no Overture place could be linked
+E000064,no_gers,vendor_a:A-0064,no Overture place could be linked
+E000069,no_gers,vendor_a:A-0069;vendor_b:B-0059,no Overture place could be linked
+E000077,no_gers,vendor_a:A-0077,no Overture place could be linked
+E000084,no_gers,vendor_a:A-0084,no Overture place could be linked
+E000101,no_gers,vendor_a:A-0101,no Overture place could be linked
+E000108,no_gers,vendor_a:A-0108,no Overture place could be linked
+E000111,no_gers,vendor_a:A-0111,no Overture place could be linked
+E000113,no_gers,vendor_a:A-0113,no Overture place could be linked
+E000118,no_gers,vendor_a:A-0118,no Overture place could be linked
+E000132,no_gers,vendor_a:A-0132;vendor_b:B-0221,no Overture place could be linked
+E000133,no_gers,vendor_a:A-0133;vendor_b:B-0074,no Overture place could be linked
+E000137,no_gers,vendor_a:A-0137,no Overture place could be linked
+E000147,no_gers,vendor_a:A-0147,no Overture place could be linked
+E000150,no_gers,vendor_a:A-0150;vendor_b:B-0177,no Overture place could be linked
+E000151,no_gers,vendor_a:A-0151,no Overture place could be linked
+E000154,no_gers,vendor_a:A-0154;vendor_b:B-0017,no Overture place could be linked
+E000157,no_gers,vendor_a:A-0157,no Overture place could be linked
+E000158,no_gers,vendor_a:A-0158,no Overture place could be linked
+E000159,no_gers,vendor_a:A-0159,no Overture place could be linked
+E000161,no_gers,vendor_a:A-0161;vendor_b:B-0029,no Overture place could be linked
+E000176,no_gers,vendor_a:A-0176,no Overture place could be linked
+E000182,no_gers,vendor_a:A-0182;vendor_b:B-0039,no Overture place could be linked
+E000188,no_gers,vendor_a:A-0188,no Overture place could be linked
+E000190,no_gers,vendor_a:A-0190;vendor_b:B-0044,no Overture place could be linked
+E000191,no_gers,vendor_a:A-0191,no Overture place could be linked
+E000196,no_gers,vendor_a:A-0196,no Overture place could be linked
+E000201,no_gers,vendor_a:A-0201,no Overture place could be linked
+E000208,no_gers,vendor_a:A-0208,no Overture place could be linked
+E000213,no_gers,vendor_a:A-0213;vendor_b:B-0117,no Overture place could be linked
+E000214,no_gers,vendor_a:A-0214,no Overture place could be linked
+E000219,no_gers,vendor_a:A-0219,no Overture place could be linked
+E000229,no_gers,vendor_a:A-0229,no Overture place could be linked
+E000234,no_gers,vendor_a:A-0234,no Overture place could be linked
+E000244,no_gers,vendor_b:B-0006,no Overture place could be linked
+E000248,no_gers,vendor_b:B-0021,no Overture place could be linked
+E000253,no_gers,vendor_b:B-0042,no Overture place could be linked
+E000256,no_gers,vendor_b:B-0048,no Overture place could be linked
+E000258,no_gers,vendor_b:B-0054,no Overture place could be linked
+E000259,no_gers,vendor_b:B-0055,no Overture place could be linked
+E000262,no_gers,vendor_b:B-0075,no Overture place could be linked
+E000265,no_gers,vendor_b:B-0085,no Overture place could be linked
+E000269,no_gers,vendor_b:B-0104,no Overture place could be linked
+E000271,no_gers,vendor_b:B-0106,no Overture place could be linked
+E000274,no_gers,vendor_b:B-0111,no Overture place could be linked
+E000277,no_gers,vendor_b:B-0119,no Overture place could be linked
+E000278,no_gers,vendor_b:B-0120,no Overture place could be linked
+E000284,no_gers,vendor_b:B-0136,no Overture place could be linked
+E000289,no_gers,vendor_b:B-0152,no Overture place could be linked
+E000290,no_gers,vendor_b:B-0157,no Overture place could be linked
+E000291,no_gers,vendor_b:B-0159,no Overture place could be linked
+E000293,no_gers,vendor_b:B-0168,no Overture place could be linked
+E000295,no_gers,vendor_b:B-0170,no Overture place could be linked
+E000299,no_gers,vendor_b:B-0189,no Overture place could be linked
+E000302,no_gers,vendor_b:B-0196,no Overture place could be linked
+E000303,no_gers,vendor_b:B-0198,no Overture place could be linked
+E000304,no_gers,vendor_b:B-0200,no Overture place could be linked
+E000308,no_gers,vendor_b:B-0207,no Overture place could be linked
+E000310,no_gers,vendor_b:B-0212,no Overture place could be linked
+E000312,no_gers,vendor_b:B-0222,no Overture place could be linked
+E000314,no_gers,vendor_b:B-0234,no Overture place could be linked
+E000317,no_gers,vendor_b:B-0239,no Overture place could be linked
+E000001,position_disagree,vendor_a:A-0001;vendor_b:B-0003,sources are 199.8 m apart
+E000013,position_disagree,vendor_a:A-0013;vendor_b:B-0199,sources are 125.4 m apart
+E000019,position_disagree,vendor_a:A-0019;vendor_b:B-0240,sources are 100.4 m apart
+E000022,position_disagree,vendor_a:A-0022;vendor_b:B-0067,sources are 149.7 m apart
+E000026,position_disagree,vendor_a:A-0026;vendor_b:B-0197,sources are 110.7 m apart
+E000030,position_disagree,vendor_a:A-0030;vendor_b:B-0037,sources are 195.0 m apart
+E000035,position_disagree,vendor_a:A-0035;vendor_b:B-0244,sources are 115.9 m apart
+E000037,position_disagree,vendor_a:A-0037;vendor_b:B-0022,sources are 106.6 m apart
+E000041,position_disagree,vendor_a:A-0041;vendor_b:B-0100,sources are 106.4 m apart
+E000048,position_disagree,vendor_a:A-0048;vendor_b:B-0089,sources are 111.2 m apart
+E000053,position_disagree,vendor_a:A-0053;vendor_b:B-0057,sources are 109.0 m apart
+E000056,position_disagree,vendor_a:A-0056;vendor_b:B-0213,sources are 103.0 m apart
+E000065,position_disagree,vendor_a:A-0065;vendor_b:B-0123,sources are 280.0 m apart
+E000072,position_disagree,vendor_a:A-0072;vendor_b:B-0163,sources are 103.6 m apart
+E000075,position_disagree,vendor_a:A-0075;vendor_b:B-0187,sources are 116.7 m apart
+E000082,position_disagree,vendor_a:A-0082;vendor_b:B-0009,sources are 215.6 m apart
+E000086,position_disagree,vendor_a:A-0086;vendor_b:B-0064,sources are 115.3 m apart
+E000087,position_disagree,vendor_a:A-0087;vendor_b:B-0164,sources are 134.9 m apart
+E000093,position_disagree,vendor_a:A-0093;vendor_b:B-0079,sources are 113.4 m apart
+E000103,position_disagree,vendor_a:A-0103;vendor_b:B-0127,sources are 121.3 m apart
+E000110,position_disagree,vendor_a:A-0110;vendor_b:B-0216,sources are 139.2 m apart
+E000114,position_disagree,vendor_a:A-0114;vendor_b:B-0011,sources are 112.1 m apart
+E000127,position_disagree,vendor_a:A-0127;vendor_b:B-0204,sources are 126.2 m apart
+E000133,position_disagree,vendor_a:A-0133;vendor_b:B-0074,sources are 130.9 m apart
+E000134,position_disagree,vendor_a:A-0134;vendor_b:B-0041,sources are 209.8 m apart
+E000136,position_disagree,vendor_a:A-0136;vendor_b:B-0030,sources are 180.5 m apart
+E000155,position_disagree,vendor_a:A-0155;vendor_b:B-0015,sources are 188.6 m apart
+E000164,position_disagree,vendor_a:A-0164;vendor_b:B-0145,sources are 106.1 m apart
+E000166,position_disagree,vendor_a:A-0166;vendor_b:B-0091,sources are 177.2 m apart
+E000170,position_disagree,vendor_a:A-0170;vendor_b:B-0226,sources are 112.1 m apart
+E000173,position_disagree,vendor_a:A-0173;vendor_b:B-0146,sources are 164.4 m apart
+E000179,position_disagree,vendor_a:A-0179;vendor_b:B-0086,sources are 191.9 m apart
+E000197,position_disagree,vendor_a:A-0197;vendor_b:B-0108,sources are 208.0 m apart
+E000227,position_disagree,vendor_a:A-0227;vendor_b:B-0052,sources are 128.1 m apart
+E000239,position_disagree,vendor_a:A-0239;vendor_b:B-0154,sources are 128.6 m apart

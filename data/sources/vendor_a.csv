@@ -1,0 +1,242 @@
+vendor,record_id,name,owner,asset_type,address,postcode,city,country,lat,lon
+vendor_a,A-0001,Donna Food,,,Cremerstraat 154,3195VB,Pernis Rotterdam,NL,51.89104,4.38648
+vendor_a,A-0002,rijnmond Gas,,,Stoomloggerweg 3,3133KT,Vlaardingen,NL,51.898352,4.314016
+vendor_a,A-0003,Ghs Fluid Power,,,Heliniumweg 8,3133AX,Vlaardingen,NL,51.898897,4.332852
+vendor_a,A-0004,Action Airco Rotterdam,,Manufacturing plant,Mandenmakerstraat 106,3194DG,Hoogvliet Rotterdam,NL,51.867439,4.37463
+vendor_a,A-0005,Media Tenno,,Industrial services,Bellstraat 2,3133KE,Vlaardingen,NL,51.90307,4.315221
+vendor_a,A-0006,BurandoC ustoms Services,,,Arie den Toomweg 37,3089KA,Rotterdam,NL,51.887224,4.420399
+vendor_a,A-0007,Meubel Mirella,,,Industrieewg 25,3133EE,Vlaardingen,NL,51.901879,4.329323
+vendor_a,A-0008,Rbm Engineering Services,,Industrial services,Olivier van Noortlaan 120,3133AT,Vlaardingen,NL,51.900318,4.342023
+vendor_a,A-0009,Mammoet Rotterdam,,Logistics & transport,Karel Doormanweg 43,,Schiedam,NL,51.902531,4.372477
+vendor_a,A-0010,Van De Graaf Metaal Rotterdam,,Manufacturing plant,3e Industriestraat 8,3133EJ,Vlaardingen,NL,51.902905,4.332066
+vendor_a,A-0011,BYTECONTROL,,Industrial services,Nieuwe Wetering 102,3194TB,Hoogvliet Rotterdam,NL,51.864671,4.377003
+vendor_a,A-0012,AFVALBRENGPUNT GEMEENTE VLAARDINGEN,,,Kreekweg,3133AZ,Vlaardingen,NL,51.899109,4.330936
+vendor_a,A-0013,Solution Partner Koster,,Industrial services,Dennenhof 5,3181BD,Rozenburg,NL,51.901522,4.257152
+vendor_a,A-0014,Usocore Bv,,Wholesale,Hoefsmidstraat 41,,Hoogvliet Rotterdam,NL,51.872104,4.372195
+vendor_a,A-0015,Vlaardingen,,Manufacturing plant,Koggehaven 3,3133LA,Vlaardingen,NL,51.900499,4.310621
+vendor_a,A-0016,UTW,,,Bunschotenweg 58,3089KC,Rotterdam,NL,51.886034,4.41631
+vendor_a,A-0017,Majrada - Noen Seafood B.V.,,Wholesale,Fortuanweg 26,3113AN,Schiedam,NL,51.904886,4.411326
+vendor_a,A-0018,ExxonMobil Contractor Gate B.V.,,Manufacturing plant,Welplaatweg 12,3197KS,Botlek Rotterdam,NL,51.874104,4.283026
+vendor_a,A-0019,Bij Lisa,,Manufacturing plant,Oranjelaan 42,,Rozenburg,NL,51.903533,4.241406
+vendor_a,A-0020,Marine & Offshore Dräger,,Manufacturing plant,Beurtschipperstraat,3194DK,Hoogvliet Rotterdam,NL,51.865555,4.382434
+vendor_a,A-0021,Peinemann,,Office,Nieuwe Langeweg,3194DB,Hoogvliet Rotterdam,NL,51.869387,4.371803
+vendor_a,A-0022,De Staalbroeders B.V.,,Industrial services,Marconistraat 7,3133KL,Vlaardingen,NL,51.903059,4.307813
+vendor_a,A-0023,"Kalama Chemical, B.V. Emerald",,Manufacturing plant,Montrealweg 15,3197KH,Botlek Rotterdam,NL,51.886306,4.260203
+vendor_a,A-0024,Maasstad Sealings Bv Rotterdam,,Manufacturing plant,Hoefsmidstraat 40,,Hoogvliet Rotterdam,NL,51.872408,4.374388
+vendor_a,A-0025,A.c.t.,,Logistics & transport,Hoefsmidstraat 41,3194AA,Hoogvliet Rotterdam,NL,51.87214,4.372224
+vendor_a,A-0026,Jeeps And,,Office,Energieweg 35,3133EC,Vlaardingen,NL,51.90307,4.324916
+vendor_a,A-0027,POLSKI WARSZTAT VLAARDINGEN MSV  GARAGE,,Industrial services,Spoorsingel 42,,Vlaardingen,NL,51.90456,4.349446
+vendor_a,A-0028,CARU,,Manufacturing plant,Seattleweg 34,3195ND,Pernis Rotterdam,NL,51.877026,4.397262
+vendor_a,A-0029,Rotterdam Haven B.V.,,Office,Westgeulstraat 5,,Botlek Rotterdam,NL,51.877723,4.322237
+vendor_a,A-0030,A M Recycling,,Utilities,Montrealweg,3197KH,Botlek Rotterdam,NL,51.880221,4.262326
+vendor_a,A-0031,Box2trade,,Logistics & transport,Butaanweg 50,3196KC,Vondelingenplaat Rotterdam,NL,51.893495,4.375855
+vendor_a,A-0032,Poly Marine Fender Systems,,,Energieweg 46,3133EC,Vlaardingen,NL,51.902855,4.325168
+vendor_a,A-0033,Berlognshipping,,Logistics & transport,Chemieweg 15,,Botlek Rotterdam,NL,51.876312,4.272544
+vendor_a,A-0034,Terminal Uvarovsk,,Tank storage / warehouse,Welplaatweg 26,3197KS,Botlek Rotterdam,NL,51.878802,4.282117
+vendor_a,A-0035,HM Group B.V.,,Logistics & transport,George Stephensonweg 25,3133KJ,Vlaardingen,NL,51.904155,4.313817
+vendor_a,A-0036,Lab Medical Logistics B.v. Rotterdam,,Logistics & transport,Pastoriestraat 1,3195HT,Pernis Rotterdam,NL,51.886074,4.398589
+vendor_a,A-0037,Almatis BV Rotterdam,,Industrial services,Theemsweg 30,3197KM,Botlek Rotterdam,NL,51.885498,4.241378
+vendor_a,A-0038,Uxit,,Office,Mercuriusweg 12,3113AR,Schiedam,NL,51.904718,4.411734
+vendor_a,A-0039,Rijnmond 3,,Logistics & transport,Botlekstraat 2,,Botlek Rotterdam,NL,51.890302,4.269404
+vendor_a,A-0040,Clg,,Logistics & transport,Shannonweg 84,,Botlek Rotterdam,NL,51.87707,4.243468
+vendor_a,A-0041,Ecodor,,Wholesale,3e Industriestraat 23,3133EJ,Vlaardingen,NL,51.903349,4.332656
+vendor_a,A-0042,J. de,,Office,Koningin Wilhelminahaven ZZ 15,3134KG,Vlaardingen,NL,51.93963,4.219309
+vendor_a,A-0043,ALPCH,,Industrial services,Merseyweg 10,3197KG,Botlek Rotterdam,NL,51.884891,4.257466
+vendor_a,A-0044,Shootlight.nl,,Logistics & transport,Wilhelm Tellhof 71,,Hoogvliet Rotterdam,NL,51.870746,4.362083
+vendor_a,A-0045,Jgk Ravenstijn Betonboringen,,Industrial services,3e Indsutriestraat 23,3133EJ,Vlaardingen,NL,51.886566,4.472941
+vendor_a,A-0046,Greenport oRtterdam B.v.,,Office,Pastoriestraat 1,3195HT,Pernis Rotterdam,NL,51.886431,4.398266
+vendor_a,A-0047,Scheur Recylcing 12,,Manufacturing plant,1e Welplaatdwarsweg 2,,Botlek Rotterdam,NL,51.881235,4.29004
+vendor_a,A-0048,LINDE GAS,,Industrial services,Botlekweg 169,3197KA,Botlek Rotterdam,NL,51.892984,4.261637
+vendor_a,A-0049,De Probleemoplosser B.V.,,Office,Kreekweg 8,3133AZ,Vlaardingen,NL,51.899468,4.329457
+vendor_a,A-0050,Plate Logistics B.v De,,Manufacturing plant,Chemieweg 15,3197KC,Botlek Rotterdam,NL,51.879142,4.27072
+vendor_a,A-0051,ODIJK'S HANDELMAATSCHAPPIJ B.V.,,Wholesale,Mercuriusweg 14,,Schiedam,NL,51.90326,4.412354
+vendor_a,A-0052,I-tqe B.v.,,Office,Koningin Wilhelminahaven ZZ 21,3134KG,Vlaardingen,NL,51.903404,4.353211
+vendor_a,A-0053,Dkaalux (showroom),,Manufacturing plant,Mandnemakerstraat 102,3194DG,Hoogvliet Rotterdam,NL,51.867406,4.375577
+vendor_a,A-0054,Werk Dtc B.V.,,Wholesale,Bunschotenweg 110,3089KC,Rotterdam,NL,51.888448,4.414152
+vendor_a,A-0055,Ofsfhore Energy - Green Marine,,,Jan van Galenstraat 56,3115JG,Schiedam,NL,51.904188,4.375963
+vendor_a,A-0056,"Thermoprobe, Inc. :: Portable Measurement For Petroleum, Bulk Liquids And Laboratory Rotterdam",,Manufacturing plant,Pottebakkerstraat 15,3194AD,Hoogvliet Rotterdam,NL,51.871703,4.376327
+vendor_a,A-0057,Maverick Manufact. B.v.,,Wholesale,Jan van Galenstraat 25,3115JG,Schiedam,NL,51.904544,4.376568
+vendor_a,A-0058,BBH1,,Tank storage / warehouse,Droespolderweg 150,3197LZ,Botlek Rotterdam,NL,51.900488,4.235045
+vendor_a,A-0059,Welplaat Cold 21,,Tank storage / warehouse,Maassluissedijk 179,,Vlaardingen,NL,51.896109,4.301851
+vendor_a,A-0060,SPOLARPV,,Office,Nieuwesluisweg 192,,Botlek Rotterdam,NL,51.883712,4.205355
+vendor_a,A-0061,Staalharderij Dominial,,Manufacturing plant,Karel Doormanweg 39,,Schiedam,NL,51.904015,4.372233
+vendor_a,A-0062,SCHWEISSERTEAM BENELUX,,Office,Steenhouwerstraat 74,3194AG,Hoogvliet Rotterdam,NL,51.872972,4.37618
+vendor_a,A-0063,Dga Vastgoedonderhoud B.v.,,Industrial services,Mercuriusstraat 26,3133EN,Vlaardingen,NL,51.903199,4.330086
+vendor_a,A-0064,Van Vliet Autos,,Office,Henry Fordstraat 17,3238BE,Zwartewaal,NL,51.914503,4.3354
+vendor_a,A-0065,Osundalo Solar Ssytems,,Office,Abel Tasmanstraat 61,3165AM,Rotterdam-Albrandswaard,NL,51.869913,4.413723
+vendor_a,A-0066,EXCEPTIONEEL TRANSPORT EUROPA,,Logistics & transport,Jan van Galenstraat 64,3115JG,Schiedam,NL,51.904711,4.376161
+vendor_a,A-0067,Gevelrenovatie En Onderhoud Rijnmond Rotterdam,,Industrial services,Steenhouwerstraat 102,3194AG,Hoogvliet Rotterdam,NL,51.87254,4.375746
+vendor_a,A-0068,Van Aken & Meubelmakerij,,,Bellstraat 2,3133KE,Vlaardingen,NL,51.90364,4.315566
+vendor_a,A-0069,Waterweg Cleaning 2,,Logistics & transport,Pastoriestraat 1,,Pernis Rotterdam,NL,51.885905,4.401458
+vendor_a,A-0070,Cetnral Shipping (holland) B.v.,,Logistics & transport,Hoefsmidstarat 41,3194AA,Hoogvliet Rotterdam,NL,51.872526,4.373502
+vendor_a,A-0071,Libbenga Staalbouw Bv Rotterdam,,Manufacturing plant,Kotterstraat 20,3133KW,Vlaardingen,NL,51.898567,4.315083
+vendor_a,A-0072,Allways Cooling,,Wholesale,Klompenmakerstraat 49,3194DD,Hoogvliet Rotterdam,NL,51.867754,4.37847
+vendor_a,A-0073,Logistics And Warehousing Pod,,Logistics & transport,Niuewesluisweg 190,3197KV,Botlek Rotterdam,NL,51.86966,4.256944
+vendor_a,A-0074,Cargo,,Logistics & transport,Klompenmakerstraat 2,3194DE,Hoogvliet Rotterdam,NL,51.867502,4.380407
+vendor_a,A-0075,Baosen,,Office,Seattleweg 1,3195ND,Pernis Rotterdam,NL,51.874391,4.410618
+vendor_a,A-0076,Turnaround Services Bv (mdtas) Maasdelta,,Manufacturing plant,Werfdijk 2,,Pernis Rotterdam,NL,51.888839,4.396342
+vendor_a,A-0077,Brielse Bulk Handling 27,,Manufacturing plant,Petroleumweg 30,3196KD,Vondelingenplaat Rotterdam,NL,51.896098,4.346882
+vendor_a,A-0078,Container Hotel Rotterdam,,Tank storage / warehouse,Bunschotenweg 145,3089KB,Rotterdam,NL,51.890207,4.405522
+vendor_a,A-0079,Boston Petroleum B.v.,,Wholesale,Nieuwesluisweg 202,3197KV,Botlek Rotterdam,NL,51.870939,4.252786
+vendor_a,A-0080,D & R Staal,,Manufacturing plant,Steenhouwerstraat 44,,Hoogvliet Rotterdam,NL,51.871691,4.378336
+vendor_a,A-0081,Diamond Flower Information (nl) B.V.,,Industrial services,Klompenmakerstraat 89,,Hoogvliet Rotterdam,NL,51.869291,4.375439
+vendor_a,A-0082,Serre Royal,,Industrial services,George Stephensonweg,3133KJ,Vlaardingen,NL,51.903066,4.318085
+vendor_a,A-0083,WESDORP TRANSPORT,,Logistics & transport,Nieuwe Wetering 173,3194TB,Hoogvliet Rotterdam,NL,51.866154,4.373216
+vendor_a,A-0084,HBTAL,,Logistics & transport,Niuewe Langeweg 165,3194DC,Hoogvliet Rotterdam,NL,51.8692,4.36997
+vendor_a,A-0085,Aludra B.v. Rotterdam,,Manufacturing plant,Marconistraat 18,,Vlaardingen,NL,51.902481,4.308215
+vendor_a,A-0086,RAMLAB,,Manufacturing plant,RDM-plein 12,3089JT,Rotterdam,NL,51.898835,4.417894
+vendor_a,A-0087,Pwb,,Office,Klompenmakerstraat 135,3194DD,Hoogvliet Rotterdam,NL,51.86942,4.371914
+vendor_a,A-0088,Mainfreight,,Tank storage / warehouse,Abel Tasmanstraat,3165AM,Rotterdam-Albrandswaard,NL,51.868571,4.41614
+vendor_a,A-0089,SATRA TRANSPORT,,Logistics & transport,Taanderijstraat 25,3133ET,Vlaardingen,NL,51.904683,4.327629
+vendor_a,A-0090,VG ENERGY STORAGE B.V.,,Wholesale,Jan van Galenstraat 33,3115JG,Schiedam,NL,51.903849,4.376457
+vendor_a,A-0091,Dura Haven & Industrie,,,Oude Maasweg 2,3197KJ,Botlek Rotterdam,NL,51.888062,4.313732
+vendor_a,A-0092,Vereecke Jeroen,,Manufacturing plant,Klompenmakerstraat 59,3194DD,Hoogvliet Rotterdam,NL,51.868482,4.378256
+vendor_a,A-0093,Cultieflex Rotterdam,,,Pottebakkerstraat 21,3194AD,Hoogvliet Rotterdam,NL,51.872016,4.374784
+vendor_a,A-0094,HOEFNAGEL METALS RECYCLING B.V.,,Wholesale,Marconistraat,3133KL,Vlaardingen,NL,51.903882,4.310088
+vendor_a,A-0095,Port Roterdam,,,Merseyweg 70,3197KG,Botlek Rotterdam,NL,51.898564,4.234536
+vendor_a,A-0096,Route7 Transport B.V.,,Logistics & transport,4e Industriestraat 37,3133EK,Vlaardingen,NL,51.904785,4.330604
+vendor_a,A-0097,Consolidation Ssc,,Tank storage / warehouse,Butaanweg 5,3196KC,Vondelingenplaat Rotterdam,NL,51.895242,4.36987
+vendor_a,A-0098,Atlantic Pacific Logistics Bv Netherlands B.V.,,Office,Butaanweg 5,3196KC,Vondelingenplaat Rotterdam,NL,51.896072,4.370401
+vendor_a,A-0099,Pcs,,Tank storage / warehouse,Streefwaalseweg 10,3195KN,Pernis Rotterdam,NL,51.884945,4.39703
+vendor_a,A-0100,4ALLBUSINESS TELECOM,,Manufacturing plant,Jan van Galenstraat 104,3115JG,Schiedam,NL,51.90357,4.374176
+vendor_a,A-0101,Delta Recycling 19 Rotterdam,,Industrial services,Petroleumweg 54,3196KD,Vondelingenplaat Rotterdam,NL,51.898197,4.354654
+vendor_a,A-0102,S. Post Transoprt B.v.,,Logistics & transport,Mercuriusweg 12,,Schiedam,NL,51.903455,4.412257
+vendor_a,A-0103,Tailored Lab Solutions,,Industrial services,Olivier van Noortlaan 120,,Vlaardingen,NL,51.900265,4.34261
+vendor_a,A-0104,Secure Dynamic It Diensten Rotterdam,,Industrial services,Stoomloggerweg 8,3133KT,Vlaardingen,NL,51.898392,4.315516
+vendor_a,A-0105,CUSTOMS SUPPORT ROTTERDAM SAFETY - STOP & GO,,Logistics & transport,Nieuwesluisweg 202,3197KV,Botlek Rotterdam,NL,51.871064,4.252877
+vendor_a,A-0106,Zeilmakerij Bax,,,Suikerbakkerstraat 36,3194AK,Hoogvliet Rotterdam,NL,51.868515,4.378719
+vendor_a,A-0107,Mrk Fresh Group Rotterdam,,Wholesale,Kreekweg 8,3133AZ,Vlaardingen,NL,51.899972,4.330013
+vendor_a,A-0108,MBM,,,Hoefsmidstraat 41,3194AA,Hoogvliet Rotterdam,NL,51.871484,4.373328
+vendor_a,A-0109,Mersen Benelux,,,Mercuriusweg 4,3113AR,Schiedam,NL,51.904715,4.41429
+vendor_a,A-0110,D.w.t. Transportbemidedling En Transport,,Logistics & transport,Parsifalstraat 1,3194WD,Hoogvliet Rotterdam,NL,51.867895,4.362357
+vendor_a,A-0111,DJT,,Logistics & transport,Oranjelaan 43,3181HK,Rozenburg,NL,51.902857,4.241313
+vendor_a,A-0112,HYDRAULIEK TURENHOUT,,Industrial services,Marconistraat,3133KL,Vlaardingen,NL,51.903496,4.310217
+vendor_a,A-0113,DRTB,,Logistics & transport,Shannonweg,3197LG,Botlek Rotterdam,NL,51.930233,4.283553
+vendor_a,A-0114,Parabolo,,,Heysekade 10,3089TE,Rotterdam,NL,51.893386,4.418792
+vendor_a,A-0115,Novadock,,Manufacturing plant,Deltaweg 148,3133KM,Vlaardingen,NL,51.900446,4.335699
+vendor_a,A-0116,Civiel Flexuit B.V.,,Industrial services,Fidessapad 7,3193PA,Hoogvliet Rotterdam,NL,51.870716,4.34522
+vendor_a,A-0117,Sti Services Bv,,Industrial services,Waddingswaard 66,3176XD,Poortugaal,NL,51.864864,4.392952
+vendor_a,A-0118,Nieuwe Bulk Handling 18,,Logistics & transport,Kanaaldijk West 3,3238LM,Zwartewaal,NL,51.872468,4.230847
+vendor_a,A-0119,Pentrade Fmcg Distribution B.V.,,Wholesale,Nieuwesluisweg 102,3197KV,Botlek Rotterdam,NL,51.867338,4.2708
+vendor_a,A-0120,Tankstorage Beheer B.v.,,Tank storage / warehouse,Quebecstraat 7,3197KL,Botlek Rotterdam,NL,51.886459,4.280752
+vendor_a,A-0121,FASHIONSTORE4YOU,,Industrial services,Dwarsweg 40,,Rozenburg,NL,51.902343,4.23872
+vendor_a,A-0122,SGS,,,Tinnegieterstraat 3,3194AL,Hoogvliet Rotterdam,NL,51.872367,4.378502
+vendor_a,A-0123,Oh Me Lieve Augutseijn Workshops,,Industrial services,Noordeinde 32,3238BG,Zwartewaal,NL,51.882788,4.225565
+vendor_a,A-0124,Reefer Sales Europe B.V.,,Manufacturing plant,Bunschotenweg 200,3089KC,Rotterdam,NL,51.890158,4.403205
+vendor_a,A-0125,Wdv Bedrijfskleding Rotterdam,,Industrial services,Bunschotenweg 141,3089KB,Rotterdam,NL,51.890287,4.405422
+vendor_a,A-0126,Flex Project Support Bv,,Industrial services,Steenhouwerstraat 78,3194AG,Hoogvliet Rotterdam,NL,51.872949,4.375615
+vendor_a,A-0127,Togetthere Forwarding And Shipping,,Logistics & transport,Butaanweg 5,,Vondelingenplaat Rotterdam,NL,51.895728,4.372372
+vendor_a,A-0128,Netherlands BV Wärtsilä,,Manufacturing plant,Havenstraat 24,3115HD,Schiedam,NL,51.901129,4.399229
+vendor_a,A-0129,Hoefnagel Sportprijzen B.V.,,Tank storage / warehouse,Marconistraat 7,,Vlaardingen,NL,51.90352,4.310249
+vendor_a,A-0130,Jk Keyboards,,Industrial services,Kreekweg 8,3133AZ,Vlaardingen,NL,51.899656,4.328465
+vendor_a,A-0131,Vondelingenplaat B.V.,,Logistics & transport,Propaanweg 18,3196KH,Vondelingenplaat Rotterdam,NL,51.890892,4.374424
+vendor_a,A-0132,Marine Supply 7 Noordzee,,Manufacturing plant,Btolekweg 121,3197KA,Botlek Rotterdam,NL,51.875558,4.295488
+vendor_a,A-0133,Caland Coatings 17 B.V.,,Industrial services,Welplaatweg 115,3197KS,Botlek Rotterdam,NL,51.880406,4.303977
+vendor_a,A-0134,Rometal,,Manufacturing plant,Quarantaineweg 10,3089KP,Rotterdam,NL,51.896811,4.405518
+vendor_a,A-0135,Mourik Services BV,,Office,Nieuwesluisweg 110,3197KV,Botlek Rotterdam,NL,51.867002,4.267234
+vendor_a,A-0136,Tunderman Group,,Logistics & transport,Nieuwesluisweg 184,3197KV,Botlek Rotterdam,NL,51.870243,4.259671
+vendor_a,A-0137,Inspine,,Wholesale,Havenstraat 30,3115HD,Schiedam,NL,51.961672,4.314616
+vendor_a,A-0138,Van Der Int. Transportbedrijf,,Logistics & transport,Marco Polostraat 16,3165AL,Rotterdam-Albrandswaard,NL,51.871441,4.419611
+vendor_a,A-0139,Trademark Leasing & Trading,,Manufacturing plant,Koddeweg 14,3194DH,Hoogvliet Rotterdam,NL,51.866347,4.380684
+vendor_a,A-0140,Saipem 7000 B.V.,,Office,Professor Gerbrandyweg 21,3197KK,Botlek Rotterdam,NL,51.888432,4.290259
+vendor_a,A-0141,Allround KoeriersB v,,Logistics & transport,Mandenmakerstraat 76,3194DG,Hoogvliet Rotterdam,NL,51.866862,4.378116
+vendor_a,A-0142,HELLMANN WORLDWIDE LOGISTICS DEUTSCHLAND,,Logistics & transport,Shannonweg 11,3197LG,Botlek Rotterdam,NL,51.869979,4.260004
+vendor_a,A-0143,SGS Nederland B.V.,,,Welplaatweg 12,3197KS,Botlek Rotterdam,NL,51.8737,4.279599
+vendor_a,A-0144,P2s B.v.,,Industrial services,Platte Drogedijk 6,3194KD,Hoogvliet Rotterdam,NL,51.866214,4.3758
+vendor_a,A-0145,Tuppens B.V.,,Industrial services,Jan van Galenstraat 29,3115JG,Schiedam,NL,51.903967,4.376922
+vendor_a,A-0146,Alba Compoennts,,Wholesale,3e Industriestraat 25,3133EJ,Vlaardingen,NL,51.903383,4.33188
+vendor_a,A-0147,Scaffolding 25 Waterweg,,Manufacturing plant,Wouddijk 6,3238LG,Zwartewaal,NL,51.874971,4.215524
+vendor_a,A-0148,URBAN REEF,,Industrial services,RDM-plein 12,3089JT,Rotterdam,NL,51.898302,4.418495
+vendor_a,A-0149,ExxonMobil Nederland B.V.,,Office,Botlekweg 121,3197KA,Botlek Rotterdam,NL,51.870469,4.300814
+vendor_a,A-0150,Waterweg Bulk Handling 23 Rotterdam,,Industrial services,Maasboulevard,3133AK,Vlaardingen,NL,51.895756,4.340455
+vendor_a,A-0151,WCH2,,,Vondelingenweg 545,3196KK,Vondelingenplaat Rotterdam,NL,51.8841,4.324692
+vendor_a,A-0152,Organik Kimya Netherlands,,Tank storage / warehouse,Chemieweg 7,,Botlek Rotterdam,NL,51.876855,4.266452
+vendor_a,A-0153,Care Marine,,Manufacturing plant,Oude Maasweg 35,3197KJ,Botlek Rotterdam,NL,51.872684,4.324854
+vendor_a,A-0154,Cold Store 26 Waterweg,,Logistics & transport,Vondelingenweg 550,3196KK,Vondelingenplaat Rotterdam,NL,51.891733,4.323851
+vendor_a,A-0155,Coolers Rotterdam,,Logistics & transport,Abel Tasmanstraat 1,3165AM,Rotterdam-Albrandswaard,NL,51.869501,4.417998
+vendor_a,A-0156,Handelsmaatschappij Holland B.v.,,Office,Vestaplein 14,3089RK,Rotterdam,NL,51.895988,4.419459
+vendor_a,A-0157,Huntsman,,Office,Merseyweg 10,,Botlek Rotterdam,NL,51.857019,4.20321
+vendor_a,A-0158,PINOYBALIKBAYANBOX,,Logistics & transport,Merwedestraat 29,3114SW,Schiedam,NL,51.886761,4.536057
+vendor_a,A-0159,CIB,,Wholesale,Fultonstraat 48,3133KH,Vlaardingen,NL,51.902682,4.309072
+vendor_a,A-0160,Tendenz Rotterdam,,Office,Hoefsmidstraat 41,3194AA,Hoogvliet Rotterdam,NL,51.872192,4.372666
+vendor_a,A-0161,Noordzee Tank Cleaning 13,,Industrial services,Petroleumweg,3196KD,Vondelingenplaat Rotterdam,NL,51.878473,4.358713
+vendor_a,A-0162,Terminal Vlaardingen Vopak,,Tank storage / warehouse,Welplaatweg 12,3197KS,Botlek Rotterdam,NL,51.874922,4.278123
+vendor_a,A-0163,Medihealthgroup Pernis,,,Vroomstraat 13,3195VP,Pernis Rotterdam,NL,51.888076,4.389011
+vendor_a,A-0164,Pernis BP,,Manufacturing plant,Petroleumweg 46,3196KD,Vondelingenplaat Rotterdam,NL,51.887933,4.351658
+vendor_a,A-0165,Fotreck,,Industrial services,Steenhouwerstraat 19,3194AG,Hoogvliet Rotterdam,NL,51.872555,4.377995
+vendor_a,A-0166,Optimaal Computers,,Industrial services,Oude Wal 53,3193EM,Hoogvliet Rotterdam,NL,51.87258,4.351536
+vendor_a,A-0167,Nofagroup Nofalab B.V.,,,Jan van Galenstraat 41,3115JG,Schiedam,NL,51.903934,4.376388
+vendor_a,A-0168,International transport line Rotterdam,,Logistics & transport,Mandenmakerstraat 25,3194DA,Hoogvliet Rotterdam,NL,51.866975,4.379631
+vendor_a,A-0169,Touch &,,Office,Kreekweg 18,3133AZ,Vlaardingen,NL,51.89897,4.331099
+vendor_a,A-0170,Dnz Transport & Koeriersdiensten,,Logistics & transport,Nieuwesluisweg 202,3197KV,Botlek Rotterdam,NL,51.870824,4.253368
+vendor_a,A-0171,C.k. Agencies B.v. Rotterdam,,Wholesale,Pastoriestraat 1,3195HT,Pernis Rotterdam,NL,51.886223,4.398131
+vendor_a,A-0172,Vinod Veggify,,Wholesale,Fultonstraat 2,3133KH,Vlaardingen,NL,51.903139,4.311036
+vendor_a,A-0173,Westdijk Stevdeoring,,Logistics & transport,Koningin Wilhelminahaven NZ 11,3134KE,Vlaardingen,NL,51.90504,4.354091
+vendor_a,A-0174,Metaal Recycling De Visser,,Utilities,Klompenmakerstraat,3194DD,Hoogvliet Rotterdam,NL,51.869193,4.374274
+vendor_a,A-0175,Unifol Logistics B.V.,,Tank storage / warehouse,Oude Maasweg 4,3197KJ,Botlek Rotterdam,NL,51.88437,4.316972
+vendor_a,A-0176,Briesle Crane Hire 5,,Logistics & transport,Galgkade 6,3133KN,Vlaardingen,NL,51.90097,4.345499
+vendor_a,A-0177,Euro Piping B.v.,,Manufacturing plant,James Wattweg 70,3133KK,Vlaardingen,NL,51.902506,4.307988
+vendor_a,A-0178,Amroges,,,Oude Maasweg 6,,Botlek Rotterdam,NL,51.883684,4.317473
+vendor_a,A-0179,STAINLESS & STEEL B.V.,,Wholesale,George Stehpensonweg 27,3133KJ,Vlaardingen,NL,51.903606,4.310607
+vendor_a,A-0180,Cerexagri Werk,,Office,Tankhoofd 2,3196KE,Vondelingenplaat Rotterdam,NL,51.892249,4.339118
+vendor_a,A-0181,Pro6com,,Industrial services,van Beethovensingel 126,3133EA,Vlaardingen,NL,51.904421,4.332875
+vendor_a,A-0182,Scheur Marine Supply 14 B.V.,,Manufacturing plant,Botlekweg 121,3197KA,Botlek Rotterdam,NL,51.875957,4.302705
+vendor_a,A-0183,Blue,,Logistics & transport,Klompenmakerstraat 89,3194DD,Hoogvliet Rotterdam,NL,51.868694,4.373971
+vendor_a,A-0184,Cargo Terminal,,Tank storage / warehouse,Propaanweg 75,3196KH,Vondelingenplaat Rotterdam,NL,51.891261,4.369207
+vendor_a,A-0185,Valckesteijn Caravanstalling,,Tank storage / warehouse,Slotsedijk 191,3161PG,Rhoon,NL,51.867352,4.410416
+vendor_a,A-0186,ExxonMobil Cheimcal,,Industrial services,Botlekweg 121,3197KA,Botlek Rotterdam,NL,51.870373,4.302125
+vendor_a,A-0187,Koole Tankstorage Pernis,,Industrial services,Tankhoofd 2,3196KE,Vondelingenplaat Rotterdam,NL,51.891085,4.338638
+vendor_a,A-0188,Kreber B.v.,,Manufacturing plant,Koningin Wilhelminahaven ZZ 25,,Vlaardingen,NL,51.920373,4.412018
+vendor_a,A-0189,Vladex B.V.,,Wholesale,Nieuwesluisweg 226,3197KV,Botlek Rotterdam,NL,51.873341,4.24685
+vendor_a,A-0190,SCHEUR TANK CLEANING 4,,Manufacturing plant,Petroleumweg 50,,Vondelingenplaat Rotterdam,NL,51.88501,4.363251
+vendor_a,A-0191,G.b.i. Transport,,Logistics & transport,Leerlooierstraat,3194AB,Hoogvliet Rotterdam,NL,51.793691,4.331689
+vendor_a,A-0192,Rte Bv,,Tank storage / warehouse,Westgeulstraat 6,3197LD,Botlek Rotterdam,NL,51.87868,4.322555
+vendor_a,A-0193,Progeco B.V.,,,Eemhavenweg 99,3089KE,Rotterdam,NL,51.894004,4.403686
+vendor_a,A-0194,Rootrk B.V.,,Manufacturing plant,Mandenmakerstraat 45,3194DA,Hoogvliet Rotterdam,NL,51.867636,4.376314
+vendor_a,A-0195,Vodafone Nederland,,Office,Binnenban 52,3191CH,Hoogvliet Rotterdam,NL,51.86623,4.355357
+vendor_a,A-0196,Delta Pipe Services 6,,Industrial services,Welplaatweg 38,,Botlek Rotterdam,NL,51.88042,4.287714
+vendor_a,A-0197,Kroonbrau Bv,,Office,James Wattweg 20,3133KK,Vlaardingen,NL,51.903083,4.314303
+vendor_a,A-0198,In4u2,,Manufacturing plant,Koddeweg 7,3194DH,Hoogvliet Rotterdam,NL,51.867851,4.380991
+vendor_a,A-0199,RENEWI LOCATIE VLAARDINGEN,,,Kreekweg 80,3133AZ,Vlaardingen,NL,51.898507,4.32989
+vendor_a,A-0200,Kombirail Europe Bv Rotterdam,,Logistics & transport,Oudelandseweg 21,3194AR,Hoogvliet Rotterdam,NL,51.871765,4.371742
+vendor_a,A-0201,HARTEL BIOFUELS 1,,Manufacturing plant,Welplaatkade 29,3197KR,Botlek Rotterdam,NL,51.884297,4.296693
+vendor_a,A-0202,Huyser Draadweerstanden B.V.,,Industrial services,James Wattweg 16,3133KK,Vlaardingen,NL,51.901282,4.316243
+vendor_a,A-0203,Gts Industrial,,Industrial services,Mandenmakerstraat 116,,Hoogvliet Rotterdam,NL,51.867679,4.373723
+vendor_a,A-0204,Karl Gross Inetrnational,,Logistics & transport,Willem Barentszstraat 27,3165AA,Rotterdam-Albrandswaard,NL,51.869388,4.419125
+vendor_a,A-0205,RBT Rotterdam Bulk Terminal B.V.,,Logistics & transport,Schiedamsedijk 84,3134KK,Vlaardingen,NL,51.903614,4.365172
+vendor_a,A-0206,Mt oCbaltwater,,Office,Tornotostraat 19,3197KN,Botlek Rotterdam,NL,51.888552,4.284974
+vendor_a,A-0207,Centrum Benelux,,Wholesale,Taanderijstraat 11,3133ET,Vlaardingen,NL,51.904053,4.330863
+vendor_a,A-0208,Nieuwe Maas Pipe Services 20,,Tank storage / warehouse,Coolwijkseweg 13,,Heenvliet,NL,51.870229,4.246292
+vendor_a,A-0209,Nam Magazijn Pu West B.V.,,Office,Propaanweg 18,3196KH,Vondelingenplaat Rotterdam,NL,51.890237,4.374258
+vendor_a,A-0210,Combi Twente Rotterdam,,Logistics & transport,Butaanweg 7,3196KC,Vondelingenplaat Rotterdam,NL,51.894345,4.373019
+vendor_a,A-0211,Skan-staal,,Manufacturing plant,Mandenmakerstraat 35,3194DA,Hoogvliet Rotterdam,NL,51.868152,4.378378
+vendor_a,A-0212,Containers Mega,,,Koningin Wilhelminahaven NZ 11,3134KE,Vlaardingen,NL,51.904761,4.351415
+vendor_a,A-0213,Rijnmond Cold 24,,Industrial services,Wuoddijk 6,3238LG,Zwartewaal,NL,51.877454,4.20881
+vendor_a,A-0214,PCNBV.NL,,,Schiedamsedijk 77,,Vlaardingen,NL,51.817056,4.390711
+vendor_a,A-0215,Logwise Transport,,Logistics & transport,Shannonweg 15,3197LG,Botlek Rotterdam,NL,51.871397,4.260118
+vendor_a,A-0216,Broekman,,Logistics & transport,Mannheimweg 8,3197LR,Botlek Rotterdam,NL,51.8894,4.238665
+vendor_a,A-0217,De Mokken Printshop Rotterdam,,Wholesale,Sorongstraat 43,3193ER,Hoogvliet Rotterdam,NL,51.87014,4.352704
+vendor_a,A-0218,Brand Energy Service B. V.,,Manufacturing plant,George Stephensonweg 15,3133KJ,Vlaardingen,NL,51.903208,4.316917
+vendor_a,A-0219,Nieuwe Maas Recycling 30 B.V.,,Tank storage / warehouse,Botlekweg 146,3197KA,Botlek Rotterdam,NL,51.866732,4.297087
+vendor_a,A-0220,Hardlevel Energias Renovaveis L.d.a Rotterdam,,Utilities,1e Welplaatdwarsweg 2,,Botlek Rotterdam,NL,51.88254,4.290093
+vendor_a,A-0221,Tank Services B.v.,,Logistics & transport,Proapanweg 27,3196KH,Vondelingenplaat Rotterdam,NL,51.891837,4.376071
+vendor_a,A-0222,- staalconservering steigerbouw rope access Muehlhan,,Office,James Wattweg 26,3133KK,Vlaardingen,NL,51.901649,4.312054
+vendor_a,A-0223,AVR,,Utilities,Professor Gerbrandyweg,3197KK,Botlek Rotterdam,NL,51.897001,4.278127
+vendor_a,A-0224,Combined Barge Operators C.b.o. B.v.,,,Torontostraat 20,3197KN,Botlek Rotterdam,NL,51.89274,4.282331
+vendor_a,A-0225,Romers Transport B.V.,,Logistics & transport,Merseyweg 98,,Botlek Rotterdam,NL,51.899601,4.231979
+vendor_a,A-0226,Be-led,,Wholesale,Dwarsweg 27,3181HP,Rozenburg,NL,51.901466,4.237937
+vendor_a,A-0227,Combidex Tools,,Office,Nieuwe Waterwegstraat 5,3115HE,Schiedam,NL,51.903291,4.384126
+vendor_a,A-0228,Kabelbeschermbuis,,,Mercuriusstraat 26,3133EN,Vlaardingen,NL,51.902884,4.331571
+vendor_a,A-0229,R Van Der Voorde Onderhoudsbedrijf,,Industrial services,Hollemaretsraat 55,3238XG,Zwartewaal,NL,51.868553,4.184197
+vendor_a,A-0230,Exxon Mobil Jetty 2 Rotterdam,,,Plaatweg 30,3197KW,Botlek Rotterdam,NL,51.868627,4.310015
+vendor_a,A-0231,Arkema,,Industrial services,Tankhoofd 10,3196KE,Vondelingenplaat Rotterdam,NL,51.891918,4.337825
+vendor_a,A-0232,CTG LOGISTICS BV,,Logistics & transport,Propaanweg 53,3196KH,Vondelingenplaat Rotterdam,NL,51.891633,4.372264
+vendor_a,A-0233,Hooymeijer,,Logistics & transport,George Stephensonweg 25,3133KJ,Vlaardingen,NL,51.903243,4.312828
+vendor_a,A-0234,Noordzee,,Logistics & transport,Vondelingenweg 601,3196KK,Vondelingenplaat Rotterdam,NL,51.87852,4.349858
+vendor_a,A-0235,Fuelsaver4diesel,,Manufacturing plant,Westfrankelandsedijk 1,3115HG,Schiedam,NL,51.902972,4.397333
+vendor_a,A-0236,Deverzendservice,,Logistics & transport,Griede 22,,Hoogvliet Rotterdam,NL,51.866229,4.355842
+vendor_a,A-0237,Trapeze Software Nederland,,Office,Nieuwedijk 30,,Pernis Rotterdam,NL,51.893432,4.388497
+vendor_a,A-0238,RBC B.V.,,Tank storage / warehouse,Westgeulstraat 6,3197LD,Botlek Rotterdam,NL,51.879175,4.321606
+vendor_a,A-0239,Mega,,Office,Koningin Wilhelminahaven NZ 11,,Vlaardingen,NL,51.904334,4.351444
+vendor_a,A-0240,MTC Group,,Logistics & transport,Nieuwesluisweg 184,3197KV,Botlek Rotterdam,NL,51.869991,4.257488
+vendor_a,A-0241,SIKKENS ZUID-HOLLAND,,Office,Energieweg 48,,Vlaardingen,NL,51.902981,4.325024
